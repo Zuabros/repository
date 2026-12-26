@@ -1,0 +1,2878 @@
+game 953806268
+options: seed=63048371
+    ghosts=19
+    busters=4
+agents:
+  0 Zuabros (me, agent_id 7052068)
+  1 PierralF (agent_id 1845722)
+frame 0
+  summary: Who you gonna call... ?
+frame 1 agent 0
+  stderr: Virgin 42 added.
+  stdout: MOVE 4121 3205 Face Zuabros!
+      MOVE 6989 261 Face Zuabros!
+      MOVE 137 8462 Face Zuabros!
+      MOVE 7573 3827 Face Zuabros!
+frame 2 agent 1
+  summary: Buster 0 of player $0 moves to (1919,2322)
+      Buster 1 of player $0 moves to (2811,1031)
+      Buster 2 of player $0 moves to (300,3673)
+      Buster 3 of player $0 moves to (3515,805)
+      Buster 4 of player $1 moves to (14024,6992)
+      Buster 5 of player $1 moves to (13261,7465)
+      Buster 6 of player $1 moves to (15424,5367)
+      Buster 7 of player $1 moves to (12445,8255)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 3 agent 0
+  stderr: Virgin 32 added.
+      Virgin 43 added.
+      Virgin 48 added.
+  stdout: MOVE 2789 4231
+      MOVE 2789 4231
+      MOVE 2789 4231
+      MOVE 2789 4231
+frame 4 agent 1
+  summary: Buster 0 of player $0 moves to (2251,3050)
+      Buster 1 of player $0 moves to (2806,1831)
+      Buster 2 of player $0 moves to (1081,3848)
+      Buster 3 of player $0 moves to (3349,1588)
+      Buster 4 of player $1 moves to (13224,7008)
+      Buster 5 of player $1 moves to (12546,7106)
+      Buster 6 of player $1 moves to (15174,4607)
+      Buster 7 of player $1 moves to (11763,7837)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 5 agent 0
+  stdout: BUST 2 
+      MOVE 2955 4595
+      MOVE 2955 4595
+      MOVE 2955 4595
+frame 6 agent 1
+  summary: Buster 0 of player $0 is busting ghost 2.
+      Buster 1 of player $0 moves to (2849,2630)
+      Buster 2 of player $0 moves to (1824,4144)
+      Buster 3 of player $0 moves to (3245,2381)
+      Buster 4 of player $1 moves to (13219,6208)
+      Buster 5 of player $1 moves to (12765,6337)
+      Buster 6 of player $1 moves to (14377,4673)
+      Buster 7 of player $1 moves to (12104,7114)
+  stdout: MOVE 13211 4769 Approach 1
+      MOVE 13211 4769 Approach 1
+      MOVE 13211 4769 Approach 1
+      MOVE 13211 4769 Approach 1
+frame 7 agent 0
+  stdout: BUST 2 
+      MOVE 2955 4595
+      BUST 2 
+      MOVE 2955 4595
+frame 8 agent 1
+  summary: Buster 1 of player $0 moves to (2892,3429)
+      Buster 2 of player $0 trapped ghost 2.
+      Buster 3 of player $0 moves to (3141,3174)
+      Buster 4 of player $1 trapped ghost 1.
+      Buster 7 of player $1 moves to (12338,6349)
+  stdout: BUST 1 Bust 1
+      BUST 1 Bust 1
+      BUST 1 Bust 1
+      MOVE 12812 4802 Approach 1
+frame 9 agent 0
+  stdout: MOVE 3701 5543 Face Zuabros!
+      MOVE 5846 1874 Face Zuabros!
+      MOVE 0 0
+      MOVE 8330 4854 Face Zuabros!
+frame 10 agent 1
+  summary: Buster 0 of player $0 moves to (2653,3742)
+      Buster 1 of player $0 moves to (3600,3056)
+      Buster 2 of player $0 moves to (1502,3412) while carrying ghost 2
+      Buster 3 of player $0 moves to (3902,3420)
+      Buster 4 of player $1 moves to (13783,6775) while carrying ghost 1
+      Buster 5 of player $1 moves to (12029,6025)
+      Buster 6 of player $1 moves to (14339,3874)
+      Buster 7 of player $1 moves to (11606,6025)
+  stdout: MOVE 14871 7867 Take back 1
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 11 agent 0
+  stdout: MOVE 5846 1874 Face Zuabros!
+      MOVE 3822 7943 Face Zuabros!
+      MOVE 0 0
+      MOVE 8330 4854 Face Zuabros!
+frame 12 agent 1
+  summary: Buster 0 of player $0 moves to (3344,3338)
+      Buster 1 of player $0 moves to (3636,3855)
+      Buster 2 of player $0 moves to (1180,2680) while carrying ghost 2
+      Buster 3 of player $0 moves to (4663,3666)
+      Buster 4 of player $1 moves to (14348,7342) while carrying ghost 1
+      Buster 5 of player $1 moves to (11293,5713)
+      Buster 6 of player $1 moves to (14302,3075)
+      Buster 7 of player $1 moves to (10874,5701)
+  stdout: MOVE 14871 7867 Take back 1
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 13 agent 0
+  stderr: Virgin 46 added.
+      RadarScore T7 S75
+  stdout: MOVE 5930 603 Face Zuabros!
+      MOVE 7573 3827 Face Zuabros!
+      MOVE 0 0
+      RADAR
+frame 14 agent 1
+  summary: Buster 0 of player $0 moves to (3894,2757)
+      Buster 1 of player $0 moves to (4436,3849)
+      Buster 2 of player $0 moves to (858,1948) while carrying ghost 2
+      Buster 3 of player $0 used his radar.
+      Buster 4 of player $1 moves to (14871,7867) while carrying ghost 1
+      Buster 5 of player $1 moves to (10698,6248)
+      Buster 6 of player $1 moves to (14264,2276)
+      Buster 7 of player $1 moves to (10363,6316)
+  stdout: MOVE 14871 7867 Take back 1
+      MOVE 9598 7236 Approach 8
+      MOVE 14240 1760 Explore
+      MOVE 9598 7236 Approach 8
+frame 15 agent 0
+  stderr: Virgin 33 added.
+      Virgin 34 added.
+      Virgin 35 added.
+      Virgin 37 added.
+  stdout: MOVE 6402 1764
+      MOVE 6402 1764
+      MOVE 0 0
+      MOVE 6402 1764
+frame 16 agent 1
+  summary: Buster 0 of player $0 moves to (4638,2462)
+      Buster 1 of player $0 moves to (4985,3267)
+      Buster 2 of player $0 moves to (536,1216) while carrying ghost 2
+      Buster 3 of player $0 moves to (5203,3076)
+      Buster 4 of player $1 released ghost 1.
+      Buster 5 of player $1 moves to (10120,6801)
+      Buster 6 of player $1 moves to (14240,1760)
+      Buster 7 of player $1 is busting ghost 8.
+  stdout: RELEASE Release 1
+      MOVE 9342 7544 Approach 8
+      MOVE 14240 1760 Explore
+      BUST 8 Bust 8
+frame 17 agent 0
+  stdout: MOVE 6402 1764
+      MOVE 6402 1764
+      RELEASE
+      MOVE 6402 1764
+frame 18 agent 1
+  summary: Buster 0 of player $0 moves to (5382,2168)
+      Buster 1 of player $0 moves to (5534,2685)
+      Buster 2 of player $0 released ghost 2.
+      Buster 3 of player $0 moves to (5743,2485)
+      Buster 4 of player $1 moves to (14072,7829)
+      Buster 5 of player $1 trapped ghost 8.
+      Buster 6 of player $1 moves to (13440,1760)
+  stdout: MOVE 1760 7240 Explore
+      BUST 8 Bust 8
+      MOVE 1760 1760 Explore
+      BUST 8
+frame 19 agent 0
+  stdout: BUST 7 
+      BUST 7 
+      MOVE 6672 1469
+      BUST 7
+frame 20 agent 1
+  summary: Buster 2 of player $0 moves to (1335,1249)
+      Buster 3 of player $0 trapped ghost 7.
+      Buster 4 of player $1 moves to (13273,7791)
+      Buster 5 of player $1 moves to (10869,7081) while carrying ghost 8
+      Buster 6 of player $1 moves to (12814,1262)
+      Buster 7 of player $1 moves to (10686,5584)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 14502 8440 Take back 8
+      MOVE 12054 659 Approach 9
+      MOVE 11319 4153 Remember 14
+frame 21 agent 0
+  stdout: MOVE 7058 5580
+      MOVE 7058 5580
+      MOVE 7058 5580
+      MOVE 0 0
+frame 22 agent 1
+  summary: Buster 0 of player $0 moves to (5735,2886)
+      Buster 1 of player $0 moves to (5907,3393)
+      Buster 2 of player $0 moves to (1973,1732)
+      Buster 3 of player $0 moves to (5009,2167) while carrying ghost 7
+      Buster 4 of player $1 moves to (12474,7753)
+      Buster 5 of player $1 moves to (11618,7361) while carrying ghost 8
+      Buster 6 of player $1 is busting ghost 9.
+      Buster 7 of player $1 moves to (10950,4829)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 14502 8440 Take back 8
+      BUST 9 Bust 9
+      MOVE 11326 3753 Approach 14
+frame 23 agent 0
+  stdout: MOVE 7058 5580
+      MOVE 7058 5580
+      MOVE 7058 5580
+      MOVE 0 0
+frame 24 agent 1
+  summary: Buster 0 of player $0 moves to (6088,3604)
+      Buster 1 of player $0 moves to (6280,4101)
+      Buster 2 of player $0 moves to (2611,2215)
+      Buster 3 of player $0 moves to (4275,1849) while carrying ghost 7
+      Buster 4 of player $1 moves to (11675,7715)
+      Buster 5 of player $1 moves to (12367,7641) while carrying ghost 8
+      Buster 6 of player $1 is busting ghost 9.
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 14502 8440 Take back 8
+      BUST 9
+      BUST 14 Bust 14
+frame 25 agent 0
+  stdout: MOVE 7058 5580
+      BUST 4 
+      MOVE 7058 5580
+      MOVE 0 0
+frame 26 agent 1
+  summary: Buster 0 of player $0 moves to (6441,4322)
+      Buster 1 of player $0 is busting ghost 4.
+      Buster 2 of player $0 moves to (3249,2698)
+      Buster 3 of player $0 moves to (3541,1531) while carrying ghost 7
+      Buster 4 of player $1 moves to (10875,7720)
+      Buster 5 of player $1 moves to (13116,7921) while carrying ghost 8
+      Buster 6 of player $1 trapped ghost 9.
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: MOVE 8429 7735 Remember 17
+      MOVE 14502 8440 Take back 8
+      BUST 9
+      BUST 14
+frame 27 agent 0
+  stderr: Virgin 45 added.
+  stdout: BUST 4 
+      BUST 4 
+      MOVE 7058 5580
+      MOVE 0 0
+frame 28 agent 1
+  summary: Buster 0 of player $0 trapped ghost 4.
+      Buster 2 of player $0 moves to (3887,3181)
+      Buster 3 of player $0 moves to (2807,1214) while carrying ghost 7
+      Buster 4 of player $1 moves to (10075,7725)
+      Buster 5 of player $1 moves to (13865,8202) while carrying ghost 8
+      Buster 6 of player $1 moves to (13119,2002) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: MOVE 8429 7735 Remember 17
+      MOVE 14502 8440 Take back 8
+      MOVE 15391 7521 Take back 9
+      BUST 14
+frame 29 agent 0
+  stdout: MOVE 0 0
+      MOVE 8942 3420
+      MOVE 8942 3420
+      MOVE 0 0
+frame 30 agent 1
+  summary: Buster 0 of player $0 moves to (5777,3876) while carrying ghost 4
+      Buster 1 of player $0 moves to (7055,3903)
+      Buster 2 of player $0 moves to (4686,3219)
+      Buster 3 of player $0 moves to (2073,896) while carrying ghost 7
+      Buster 4 of player $1 moves to (9279,7806)
+      Buster 5 of player $1 moves to (14502,8440) while carrying ghost 8
+      Buster 6 of player $1 moves to (13424,2742) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: MOVE 8079 7928 Approach 17
+      MOVE 14502 8440 Take back 8
+      MOVE 15391 7521 Take back 9
+      BUST 14
+frame 31 agent 0
+  stdout: MOVE 0 0
+      MOVE 8942 3420
+      MOVE 8942 3420
+      MOVE 0 0
+frame 32 agent 1
+  summary: Buster 0 of player $0 moves to (5113,3430) while carrying ghost 4
+      Buster 1 of player $0 moves to (7830,3705)
+      Buster 2 of player $0 moves to (5485,3257)
+      Buster 3 of player $0 moves to (1339,579) while carrying ghost 7
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 released ghost 8.
+      Buster 6 of player $1 moves to (13728,3482) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17 Bust 17
+      RELEASE Release 8
+      MOVE 15391 7521 Take back 9
+      BUST 14
+frame 33 agent 0
+  stdout: MOVE 0 0
+      BUST 3 
+      MOVE 9330 3321
+      RELEASE
+frame 34 agent 1
+  summary: Buster 0 of player $0 moves to (4449,2984) while carrying ghost 4
+      Buster 1 of player $0 is busting ghost 3.
+      Buster 2 of player $0 moves to (6285,3270)
+      Buster 3 of player $0 released ghost 7.
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 moves to (13795,8065)
+      Buster 6 of player $1 moves to (14033,4222) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17
+      MOVE 1600 1600 Wander of
+      MOVE 15391 7521 Take back 9
+      BUST 14
+frame 35 agent 0
+  stdout: MOVE 0 0
+      BUST 3 
+      MOVE 9330 3321
+      MOVE 9330 3321
+frame 36 agent 1
+  summary: Buster 0 of player $0 moves to (3785,2538) while carrying ghost 4
+      Buster 1 of player $0 is busting ghost 3.
+      Buster 2 of player $0 moves to (7085,3283)
+      Buster 3 of player $0 moves to (2096,839)
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 moves to (13088,7690)
+      Buster 6 of player $1 moves to (14338,4962) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17
+      MOVE 1600 1600 Wander of
+      MOVE 15391 7521 Take back 9
+      BUST 14
+frame 37 agent 0
+  stdout: MOVE 0 0
+      BUST 3 
+      MOVE 9330 3321
+      MOVE 9330 3321
+frame 38 agent 1
+  summary: Buster 0 of player $0 moves to (3121,2092) while carrying ghost 4
+      Buster 1 of player $0 trapped ghost 3.
+      Buster 2 of player $0 moves to (7885,3297)
+      Buster 3 of player $0 moves to (2853,1099)
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 moves to (12381,7315)
+      Buster 6 of player $1 moves to (14643,5702) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17
+      MOVE 1600 1600 Wander of
+      MOVE 15392 7521 Take back 9
+      BUST 14
+frame 39 agent 0
+  stderr: RadarScore T20 S271
+  stdout: MOVE 0 0
+      MOVE 0 0
+      RADAR
+      MOVE 1801 8485 Face Zuabros!
+frame 40 agent 1
+  summary: Buster 0 of player $0 moves to (2456,1647) while carrying ghost 4
+      Buster 1 of player $0 moves to (7107,3363) while carrying ghost 3
+      Buster 2 of player $0 used his radar.
+      Buster 3 of player $0 moves to (2740,1891)
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 moves to (11674,6940)
+      Buster 6 of player $1 moves to (14948,6442) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17
+      MOVE 1600 1600 Wander of
+      MOVE 15392 7521 Take back 9
+      BUST 14
+frame 41 agent 0
+  stdout: MOVE 0 0
+      MOVE 0 0
+      MOVE 9483 7601 Face Zuabros!
+      MOVE 1801 8485 Face Zuabros!
+frame 42 agent 1
+  summary: Buster 0 of player $0 moves to (1792,1201) while carrying ghost 4
+      Buster 1 of player $0 moves to (6384,3021) while carrying ghost 3
+      Buster 2 of player $0 moves to (8163,4047)
+      Buster 3 of player $0 moves to (2627,2683)
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 moves to (10942,6616)
+      Buster 6 of player $1 moves to (15252,7182) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17
+      MOVE 8846 5688 Approach 16
+      MOVE 15392 7521 Take back 9
+      BUST 14
+frame 43 agent 0
+  stdout: MOVE 0 0
+      MOVE 0 0
+      MOVE 9483 7601 Face Zuabros!
+      MOVE 1801 8485 Face Zuabros!
+frame 44 agent 1
+  summary: Buster 0 of player $0 moves to (1127,756) while carrying ghost 4
+      Buster 1 of player $0 moves to (5661,2679) while carrying ghost 3
+      Buster 2 of player $0 moves to (8442,4797)
+      Buster 3 of player $0 moves to (2514,3475)
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 moves to (11068,5826)
+      Buster 6 of player $1 moves to (15392,7521) while carrying ghost 9
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17
+      MOVE 11458 3375 Approach 14
+      MOVE 15392 7521 Take back 9
+      BUST 14
+frame 45 agent 0
+  stdout: RELEASE
+      MOVE 0 0
+      MOVE 9483 7601 Face Zuabros!
+      MOVE 1801 8485 Face Zuabros!
+frame 46 agent 1
+  summary: Buster 0 of player $0 released ghost 4.
+      Buster 1 of player $0 moves to (4938,2337) while carrying ghost 3
+      Buster 2 of player $0 moves to (8720,5547)
+      Buster 3 of player $0 moves to (2401,4267)
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 moves to (11194,5036)
+      Buster 6 of player $1 released ghost 9.
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17
+      MOVE 11458 3375 Approach 14
+      RELEASE Release 9
+      BUST 14
+frame 47 agent 0
+  stdout: MOVE 1801 8485 Face Zuabros!
+      MOVE 0 0
+      MOVE 9736 7527 Face Zuabros!
+      MOVE 6480 8251 Face Zuabros!
+frame 48 agent 1
+  summary: Buster 0 of player $0 moves to (1196,1553)
+      Buster 1 of player $0 moves to (4215,1995) while carrying ghost 3
+      Buster 2 of player $0 moves to (9085,6259)
+      Buster 3 of player $0 moves to (2973,4826)
+      Buster 4 of player $1 is busting ghost 17.
+      Buster 5 of player $1 is busting ghost 14.
+      Buster 6 of player $1 moves to (15235,6737)
+      Buster 7 of player $1 is busting ghost 14.
+  stdout: BUST 17
+      BUST 14 Bust 14
+      MOVE 14240 1760 Explore
+      BUST 14
+frame 49 agent 0
+  stdout: MOVE 1801 8485 Face Zuabros!
+      MOVE 0 0
+      STUN 4
+      MOVE 6480 8251 Face Zuabros!
+frame 50 agent 1
+  summary: Buster 0 of player $0 moves to (1266,2350)
+      Buster 1 of player $0 moves to (3492,1653) while carrying ghost 3
+      Buster 2 of player $0 stuns buster 4 of player $1.
+      Buster 3 of player $0 moves to (3545,5385)
+      Buster 4 of player $1 stuns buster 2 of player $0.
+      Buster 6 of player $1 moves to (15421,5959)
+      Buster 7 of player $1 trapped ghost 14.
+  stdout: STUN 2 Stun 2
+      BUST 14
+      MOVE 16000 3545 Remember 11
+      BUST 14
+frame 51 agent 0
+  stdout: MOVE 1801 8485 Face Zuabros!
+      MOVE 0 0
+      MOVE 9085 6259
+      MOVE 6480 8251 Face Zuabros!
+frame 52 agent 1
+  summary: Buster 0 of player $0 moves to (1335,3147)
+      Buster 1 of player $0 moves to (2769,1311) while carrying ghost 3
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4117,5944)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (10612,5585)
+      Buster 6 of player $1 moves to (15608,5181)
+      Buster 7 of player $1 moves to (11567,5338) while carrying ghost 14
+  stdout: MOVE 1760 7240 Explore
+      MOVE 9810 6341 Approach 16
+      MOVE 16000 3545 Remember 11
+      MOVE 14767 7982 Take back 14
+frame 53 agent 0
+  stdout: MOVE 1801 8485 Face Zuabros!
+      MOVE 0 0
+      MOVE 9085 6259
+      MOVE 6480 8251 Face Zuabros!
+frame 54 agent 1
+  summary: Buster 0 of player $0 moves to (1405,3944)
+      Buster 1 of player $0 moves to (2046,969) while carrying ghost 3
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4689,6503)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (10839,5137)
+      Buster 6 of player $1 moves to (15770,4398)
+      Buster 7 of player $1 moves to (12184,5847) while carrying ghost 14
+  stdout: MOVE 1760 7240 Explore
+      MOVE 10839 5137 Go away from 16
+      MOVE 16000 3285 Approach 11
+      MOVE 14767 7981 Take back 14
+frame 55 agent 0
+  stdout: MOVE 3946 8341
+      MOVE 0 0
+      MOVE 9085 6259
+      MOVE 3946 8341
+frame 56 agent 1
+  summary: Buster 0 of player $0 moves to (1805,4637)
+      Buster 1 of player $0 moves to (1323,627) while carrying ghost 3
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4389,7245)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (10478,5851)
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (12801,6357) while carrying ghost 14
+  stdout: MOVE 1760 7240 Explore
+      MOVE 10027 6743 Approach 16
+      BUST 11 Bust 11
+      MOVE 14767 7981 Take back 14
+frame 57 agent 0
+  stdout: MOVE 3796 8712
+      RELEASE
+      MOVE 9085 6259
+      BUST 10
+frame 58 agent 1
+  summary: Buster 0 of player $0 moves to (2156,5356)
+      Buster 1 of player $0 released ghost 3.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 10.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (13418,6866) while carrying ghost 14
+  stdout: MOVE 1760 7240 Explore
+      BUST 16 Bust 16
+      BUST 11
+      MOVE 14767 7981 Take back 14
+frame 59 agent 0
+  stdout: MOVE 3796 8712
+      MOVE 3796 8712
+      MOVE 9085 6259
+      BUST 10
+frame 60 agent 1
+  summary: Buster 0 of player $0 moves to (2507,6075)
+      Buster 1 of player $0 moves to (1557,1392)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 10.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (14035,7376) while carrying ghost 14
+  stdout: MOVE 1760 7240 Explore
+      BUST 16
+      BUST 11
+      MOVE 14767 7981 Take back 14
+frame 61 agent 0
+  stdout: MOVE 3796 8712
+      MOVE 3796 8712
+      MOVE 9085 6259
+      BUST 10
+frame 62 agent 1
+  summary: Buster 0 of player $0 moves to (2858,6794)
+      Buster 1 of player $0 moves to (1791,2157)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 trapped ghost 10.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (14652,7886) while carrying ghost 14
+  stdout: MOVE 1760 7240 Explore
+      BUST 16
+      BUST 11
+      MOVE 14767 7981 Take back 14
+frame 63 agent 0
+  stdout: MOVE 10383 6926
+      MOVE 10383 6926
+      MOVE 9085 6259
+      MOVE 0 0
+frame 64 agent 1
+  summary: Buster 0 of player $0 moves to (3658,6808)
+      Buster 1 of player $0 moves to (2490,2545)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (3974,6561) while carrying ghost 10
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (14767,7981) while carrying ghost 14
+  stdout: MOVE 1760 7240 Explore
+      BUST 16
+      BUST 11
+      MOVE 14767 7981 Take back 14
+frame 65 agent 0
+  stdout: MOVE 10383 6926
+      MOVE 10383 6926
+      MOVE 9085 6259
+      MOVE 0 0
+frame 66 agent 1
+  summary: Buster 0 of player $0 moves to (4458,6822)
+      Buster 1 of player $0 moves to (3189,2933)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (3560,5877) while carrying ghost 10
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 released ghost 14.
+  stdout: MOVE 1760 7240 Explore
+      BUST 16
+      BUST 11
+      RELEASE Release 14
+frame 67 agent 0
+  stdout: MOVE 10383 6926
+      MOVE 10383 6926
+      MOVE 9085 6259
+      MOVE 0 0
+frame 68 agent 1
+  summary: Buster 0 of player $0 moves to (5258,6836)
+      Buster 1 of player $0 moves to (3888,3321)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (3146,5193) while carrying ghost 10
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (14047,7632)
+  stdout: MOVE 1760 7240 Explore
+      BUST 16
+      BUST 11
+      MOVE 1600 1600 Wander of
+frame 69 agent 0
+  stdout: MOVE 6885 8048
+      MOVE 0 5926
+      MOVE 9085 6259
+      MOVE 0 0
+frame 70 agent 1
+  summary: Buster 0 of player $0 moves to (5900,7314)
+      Buster 1 of player $0 moves to (3223,3766)
+      Buster 3 of player $0 moves to (2731,4509) while carrying ghost 10
+      Buster 4 of player $1 moves to (9279,7806)
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (13327,7283)
+  stdout: MOVE 1760 7240 Explore
+      BUST 16
+      BUST 11
+      MOVE 1600 1600 Wander of
+frame 71 agent 0
+  stdout: BUST 17 
+      MOVE 0 5926
+      MOVE 7206 8287
+      MOVE 0 0
+frame 72 agent 1
+  summary: Buster 0 of player $0 is busting ghost 17.
+      Buster 1 of player $0 moves to (2558,4211)
+      Buster 2 of player $0 moves to (8541,6846)
+      Buster 3 of player $0 moves to (2317,3825) while carrying ghost 10
+      Buster 4 of player $1 is busting ghost 16.
+      Buster 5 of player $1 stuns buster 2 of player $0.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (12533,7187)
+  stdout: BUST 16 Bust 16
+      STUN 2 Stun 2
+      BUST 11
+      MOVE 10383 6926 Approach 16
+frame 73 agent 0
+  stdout: BUST 17 
+      MOVE 0 5926
+      MOVE 8541 6846
+      MOVE 0 0
+frame 74 agent 1
+  summary: Buster 0 of player $0 is busting ghost 17.
+      Buster 1 of player $0 moves to (1894,4656)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (1903,3141) while carrying ghost 10
+      Buster 4 of player $1 is busting ghost 16.
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (11739,7091)
+  stdout: BUST 16
+      BUST 16 Bust 16
+      BUST 11
+      MOVE 10383 6926 Approach 16
+frame 75 agent 0
+  stdout: BUST 17 
+      MOVE 0 5926
+      MOVE 8541 6846
+      MOVE 0 0
+frame 76 agent 1
+  summary: Buster 0 of player $0 is busting ghost 17.
+      Buster 1 of player $0 moves to (1230,5102)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (1488,2457) while carrying ghost 10
+      Buster 4 of player $1 is busting ghost 16.
+      Buster 5 of player $1 is busting ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 is busting ghost 16.
+  stdout: BUST 16
+      BUST 16
+      BUST 11
+      BUST 16 Bust 16
+frame 77 agent 0
+  stdout: BUST 17 
+      BUST 12 
+      MOVE 8541 6846
+      MOVE 0 0
+frame 78 agent 1
+  summary: Buster 0 of player $0 is busting ghost 17.
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (1074,1773) while carrying ghost 10
+      Buster 5 of player $1 trapped ghost 16.
+      Buster 6 of player $1 is busting ghost 11.
+  stdout: BUST 16
+      BUST 16
+      BUST 11
+      BUST 16
+frame 79 agent 0
+  stdout: BUST 17 
+      BUST 12 
+      MOVE 8541 6846
+      MOVE 0 0
+frame 80 agent 1
+  summary: Buster 0 of player $0 is busting ghost 17.
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (660,1089) while carrying ghost 10
+      Buster 4 of player $1 moves to (8500,7987)
+      Buster 5 of player $1 moves to (11173,6247) while carrying ghost 16
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (11036,6710)
+  stdout: MOVE 7206 8287 Approach 17
+      MOVE 14611 8208 Take back 16
+      BUST 11
+      MOVE 1600 1600 Wander of
+frame 81 agent 0
+  stdout: BUST 17 
+      BUST 12 
+      MOVE 8541 6846
+      RELEASE
+frame 82 agent 1
+  summary: Buster 0 of player $0 trapped ghost 17.
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 released ghost 10.
+      Buster 4 of player $1 is busting ghost 13.
+      Buster 5 of player $1 moves to (11868,6643) while carrying ghost 16
+      Buster 6 of player $1 is busting ghost 11.
+      Buster 7 of player $1 moves to (10236,6699)
+  stdout: BUST 13 Bust 13
+      MOVE 14611 8208 Take back 16
+      BUST 11
+      MOVE 7529 6660 Approach 13
+frame 83 agent 0
+  stdout: MOVE 0 0
+      BUST 12 
+      MOVE 8541 6846
+      MOVE 0 5927
+frame 84 agent 1
+  summary: Buster 0 of player $0 moves to (5398,6691) while carrying ghost 17
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (552,1882)
+      Buster 4 of player $1 is busting ghost 13.
+      Buster 5 of player $1 moves to (12563,7039) while carrying ghost 16
+      Buster 6 of player $1 trapped ghost 11.
+      Buster 7 of player $1 moves to (9527,7070)
+  stdout: BUST 13
+      MOVE 14611 8208 Take back 16
+      BUST 11
+      MOVE 7206 8287 Remember 17
+frame 85 agent 0
+  stdout: MOVE 0 0
+      BUST 12 
+      MOVE 8541 6846
+      MOVE 0 5927
+frame 86 agent 1
+  summary: Buster 0 of player $0 moves to (4896,6068) while carrying ghost 17
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (444,2675)
+      Buster 4 of player $1 is busting ghost 13.
+      Buster 5 of player $1 moves to (13258,7436) while carrying ghost 16
+      Buster 6 of player $1 moves to (15810,5197) while carrying ghost 11
+      Buster 7 of player $1 moves to (8818,7442)
+  stdout: BUST 13
+      MOVE 14611 8208 Take back 16
+      MOVE 15921 7402 Take back 11
+      MOVE 7206 8287 Remember 17
+frame 87 agent 0
+  stdout: MOVE 0 0
+      BUST 12 
+      MOVE 8541 6846
+      MOVE 0 5927
+frame 88 agent 1
+  summary: Buster 0 of player $0 moves to (4394,5445) while carrying ghost 17
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (336,3468)
+      Buster 4 of player $1 is busting ghost 13.
+      Buster 5 of player $1 moves to (13953,7832) while carrying ghost 16
+      Buster 6 of player $1 moves to (15850,5996) while carrying ghost 11
+      Buster 7 of player $1 is busting ghost 13.
+  stdout: BUST 13
+      MOVE 14611 8208 Take back 16
+      MOVE 15921 7402 Take back 11
+      BUST 13 Bust 13
+frame 89 agent 0
+  stdout: MOVE 0 0
+      BUST 12 
+      MOVE 8541 6846
+      MOVE 0 5927
+frame 90 agent 1
+  summary: Buster 0 of player $0 moves to (3892,4822) while carrying ghost 17
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (228,4261)
+      Buster 4 of player $1 is busting ghost 13.
+      Buster 5 of player $1 moves to (14611,8208) while carrying ghost 16
+      Buster 6 of player $1 moves to (15890,6795) while carrying ghost 11
+      Buster 7 of player $1 is busting ghost 13.
+  stdout: BUST 13
+      MOVE 14611 8208 Take back 16
+      MOVE 15921 7402 Take back 11
+      BUST 13
+frame 91 agent 0
+  stdout: MOVE 0 0
+      BUST 12 
+      MOVE 8541 6846
+      BUST 12
+frame 92 agent 1
+  summary: Buster 0 of player $0 moves to (3390,4199) while carrying ghost 17
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 3 of player $0 is busting ghost 12.
+      Buster 4 of player $1 is busting ghost 13.
+      Buster 5 of player $1 released ghost 16.
+      Buster 6 of player $1 moves to (15921,7402) while carrying ghost 11
+      Buster 7 of player $1 is busting ghost 13.
+  stdout: BUST 13
+      RELEASE Release 16
+      MOVE 15921 7402 Take back 11
+      BUST 13
+frame 93 agent 0
+  stdout: MOVE 0 0
+      BUST 12 
+      STUN 4
+      BUST 12
+frame 94 agent 1
+  summary: Buster 0 of player $0 moves to (2887,3577) while carrying ghost 17
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 stuns buster 4 of player $1.
+      Buster 3 of player $0 is busting ghost 12.
+      Buster 4 of player $1 is busting ghost 13.
+      Buster 5 of player $1 moves to (13898,7846)
+      Buster 6 of player $1 released ghost 11.
+      Buster 7 of player $1 stuns buster 2 of player $0.
+  stdout: BUST 13
+      MOVE 1600 1600 Wander of
+      RELEASE Release 11
+      STUN 2 Stun 2
+frame 95 agent 0
+  stdout: MOVE 0 0
+      BUST 12 
+      MOVE 8541 6846
+      BUST 12
+frame 96 agent 1
+  summary: Buster 0 of player $0 moves to (2385,2954) while carrying ghost 17
+      Buster 1 of player $0 is busting ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 12.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (13187,7480)
+      Buster 6 of player $1 moves to (15693,6635)
+      Buster 7 of player $1 is busting ghost 13.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 14240 1760 Explore
+      BUST 13 Bust 13
+frame 97 agent 0
+  stdout: MOVE 0 0
+      BUST 12 
+      MOVE 8541 6846
+      BUST 12
+frame 98 agent 1
+  summary: Buster 0 of player $0 moves to (1882,2332) while carrying ghost 17
+      Buster 1 of player $0 trapped ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (12474,7118)
+      Buster 6 of player $1 moves to (15464,5868)
+      Buster 7 of player $1 is busting ghost 13.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      BUST 13
+frame 99 agent 0
+  stdout: MOVE 0 0
+      MOVE 0 0
+      MOVE 8541 6846
+      MOVE 7529 6660
+frame 100 agent 1
+  summary: Buster 0 of player $0 moves to (1380,1709) while carrying ghost 17
+      Buster 1 of player $0 moves to (1043,4324) while carrying ghost 12
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (988,4511)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (11756,6764)
+      Buster 6 of player $1 moves to (15236,5101)
+      Buster 7 of player $1 is busting ghost 13.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1760 Wander of
+      MOVE 14240 1760 Explore
+      BUST 13
+frame 101 agent 0
+  stdout: MOVE 0 0
+      MOVE 0 0
+      MOVE 8541 6846
+      MOVE 7529 6660
+frame 102 agent 1
+  summary: Buster 0 of player $0 moves to (877,1087) while carrying ghost 17
+      Buster 1 of player $0 moves to (855,3546) while carrying ghost 12
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (1748,4761)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (11041,6406)
+      Buster 6 of player $1 moves to (15007,4334)
+      Buster 7 of player $1 is busting ghost 13.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1760 Wander of
+      MOVE 14240 1760 Explore
+      BUST 13
+frame 103 agent 0
+  stdout: RELEASE
+      MOVE 0 0
+      MOVE 8541 6846
+      MOVE 7529 6660
+frame 104 agent 1
+  summary: Buster 0 of player $0 released ghost 17.
+      Buster 1 of player $0 moves to (667,2768) while carrying ghost 12
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (2508,5011)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (10331,6038)
+      Buster 6 of player $1 moves to (14779,3567)
+      Buster 7 of player $1 trapped ghost 13.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 14240 1760 Explore
+      BUST 13
+frame 105 agent 0
+  stdout: MOVE 6938 753
+      MOVE 0 0
+      MOVE 8541 6846
+      MOVE 6938 753
+frame 106 agent 1
+  summary: Buster 0 of player $0 moves to (1676,1043)
+      Buster 1 of player $0 moves to (480,1990) while carrying ghost 12
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (3085,4457)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (9613,5686)
+      Buster 6 of player $1 moves to (14550,2800)
+      Buster 7 of player $1 moves to (9600,7612) while carrying ghost 13
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1760 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 14437 8661 Take back 13
+frame 107 agent 0
+  stdout: MOVE 6938 753
+      MOVE 0 0
+      MOVE 8541 6846
+      MOVE 6938 753
+frame 108 agent 1
+  summary: Buster 0 of player $0 moves to (2475,999)
+      Buster 1 of player $0 moves to (292,1212) while carrying ghost 12
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (3662,3903)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (8897,5328)
+      Buster 6 of player $1 moves to (14321,2033)
+      Buster 7 of player $1 moves to (10382,7782) while carrying ghost 13
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1760 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 14437 8661 Take back 13
+frame 109 agent 0
+  stdout: MOVE 6938 753
+      RELEASE
+      MOVE 8541 6846
+      MOVE 6938 753
+frame 110 agent 1
+  summary: Buster 0 of player $0 moves to (3274,955)
+      Buster 1 of player $0 released ghost 12.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4239,3349)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (8178,4977)
+      Buster 6 of player $1 moves to (14240,1760)
+      Buster 7 of player $1 moves to (11164,7951) while carrying ghost 13
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1760 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 14437 8661 Take back 13
+frame 111 agent 0
+  stdout: MOVE 6938 753
+      MOVE 6938 753
+      MOVE 8541 6846
+      MOVE 6938 753
+frame 112 agent 1
+  summary: Buster 0 of player $0 moves to (4073,911)
+      Buster 1 of player $0 moves to (1090,1157)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4816,2794)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (7466,4612)
+      Buster 6 of player $1 moves to (13440,1760)
+      Buster 7 of player $1 moves to (11946,8121) while carrying ghost 13
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 14437 8661 Take back 13
+frame 113 agent 0
+  stdout: MOVE 6938 753
+      MOVE 6938 753
+      MOVE 8541 6846
+      MOVE 6938 753
+frame 114 agent 1
+  summary: Buster 0 of player $0 moves to (4872,867)
+      Buster 1 of player $0 moves to (1888,1102)
+      Buster 3 of player $0 moves to (5393,2239)
+      Buster 4 of player $1 moves to (8500,7987)
+      Buster 5 of player $1 moves to (6754,4247)
+      Buster 6 of player $1 moves to (12640,1760)
+      Buster 7 of player $1 moves to (12728,8290) while carrying ghost 13
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 14437 8661 Take back 13
+frame 115 agent 0
+  stdout: MOVE 6938 753
+      MOVE 6938 753
+      MOVE 6938 753
+      MOVE 6938 753
+frame 116 agent 1
+  summary: Buster 0 of player $0 moves to (5671,823)
+      Buster 1 of player $0 moves to (2686,1047)
+      Buster 2 of player $0 moves to (8337,6072)
+      Buster 3 of player $0 moves to (5970,1684)
+      Buster 4 of player $1 stuns buster 2 of player $0.
+      Buster 5 of player $1 moves to (6042,3882)
+      Buster 6 of player $1 moves to (11842,1705)
+      Buster 7 of player $1 moves to (13510,8460) while carrying ghost 13
+  stdout: STUN 2 Stun 2
+      MOVE 1600 1600 Wander of
+      MOVE 10642 1623 Approach 6
+      MOVE 14437 8661 Take back 13
+frame 117 agent 0
+  stdout: BUST 18 
+      MOVE 7337 731
+      MOVE 8337 6072
+      BUST 18
+frame 118 agent 1
+  summary: Buster 0 of player $0 is busting ghost 18.
+      Buster 1 of player $0 moves to (3484,993)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 18.
+      Buster 4 of player $1 moves to (7705,7899)
+      Buster 5 of player $1 moves to (5330,3516)
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (14292,8630) while carrying ghost 13
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      BUST 6 Bust 6
+      MOVE 14437 8661 Take back 13
+frame 119 agent 0
+  stdout: BUST 18 
+      MOVE 7337 731
+      MOVE 8337 6072
+      BUST 18
+frame 120 agent 1
+  summary: Buster 0 of player $0 is busting ghost 18.
+      Buster 1 of player $0 moves to (4282,939)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 18.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 moves to (4618,3150)
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (14437,8662) while carrying ghost 13
+  stdout: BUST 5 Bust 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      MOVE 14437 8662 Take back 13
+frame 121 agent 0
+  stdout: BUST 18 
+      MOVE 7337 731
+      MOVE 8337 6072
+      BUST 18
+frame 122 agent 1
+  summary: Buster 0 of player $0 is busting ghost 18.
+      Buster 1 of player $0 moves to (5080,885)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 18.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 moves to (3906,2785)
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 released ghost 13.
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      RELEASE Release 13
+frame 123 agent 0
+  stdout: BUST 18 
+      MOVE 7337 731
+      MOVE 8337 6072
+      BUST 18
+frame 124 agent 1
+  summary: Buster 0 of player $0 is busting ghost 18.
+      Buster 1 of player $0 moves to (5878,831)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 18.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 moves to (3194,2419)
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (13734,8279)
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      MOVE 1760 1760 Wander of
+frame 125 agent 0
+  stdout: BUST 18 
+      BUST 18 
+      MOVE 8337 6072
+      BUST 18
+frame 126 agent 1
+  summary: Buster 0 of player $0 is busting ghost 18.
+      Buster 1 of player $0 is busting ghost 18.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 18.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 moves to (2482,2053)
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (13033,7893)
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      MOVE 1600 1600 Wander of
+frame 127 agent 0
+  stdout: BUST 18 
+      BUST 18 
+      MOVE 8337 6072
+      BUST 18
+frame 128 agent 1
+  summary: Buster 0 of player $0 is busting ghost 18.
+      Buster 1 of player $0 is busting ghost 18.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 18.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 moves to (1770,1688)
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (12328,7515)
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      MOVE 1600 1760 Wander of
+frame 129 agent 0
+  stdout: BUST 18 
+      BUST 18 
+      MOVE 8337 6072
+      BUST 18
+frame 130 agent 1
+  summary: Buster 1 of player $0 trapped ghost 18.
+      Buster 2 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 moves to (1600,1600)
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (11623,7137)
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      MOVE 1600 1760 Wander of
+frame 131 agent 0
+  stdout: MOVE 5878 831 I got your back!
+      MOVE 0 0
+      MOVE 8337 6072
+      MOVE 10642 1623
+frame 132 agent 1
+  summary: Buster 0 of player $0 moves to (5878,831)
+      Buster 1 of player $0 moves to (5086,719) while carrying ghost 18
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (6770,1674)
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (10925,6745)
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      MOVE 1760 1600 Wander of
+frame 133 agent 0
+  stdout: MOVE 5086 719 I got your back!
+      MOVE 0 0
+      MOVE 8337 6072
+      MOVE 10642 1623
+frame 134 agent 1
+  summary: Buster 0 of player $0 moves to (5086,719)
+      Buster 1 of player $0 moves to (4294,607) while carrying ghost 18
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (7570,1663)
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (10225,6359)
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      MOVE 1600 1600 Wander of
+frame 135 agent 0
+  stdout: MOVE 10642 1623
+      MOVE 0 0
+      MOVE 8337 6072
+      MOVE 10642 1623
+frame 136 agent 1
+  summary: Buster 0 of player $0 moves to (5876,847)
+      Buster 1 of player $0 moves to (3502,495) while carrying ghost 18
+      Buster 3 of player $0 moves to (8370,1653)
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 moves to (9525,5973)
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      BUST 6
+      MOVE 1600 1600 Wander of
+frame 137 agent 0
+  stdout: MOVE 10243 1596
+      MOVE 0 0
+      STUN 7
+      MOVE 10243 1596
+frame 138 agent 1
+  summary: Buster 0 of player $0 moves to (6664,982)
+      Buster 1 of player $0 moves to (2710,383) while carrying ghost 18
+      Buster 2 of player $0 stuns buster 7 of player $1.
+      Buster 3 of player $0 moves to (9170,1629)
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 moves to (2292,1198)
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 stuns buster 2 of player $0.
+  stdout: BUST 5
+      MOVE 3502 495 Move to 1 since can't stun or no sight (69)
+      BUST 6
+      STUN 2 Stun 2
+frame 139 agent 0
+  stdout: MOVE 10243 1596
+      STUN 5
+      MOVE 8337 6072
+      BUST 6
+frame 140 agent 1
+  summary: Buster 0 of player $0 moves to (7452,1117)
+      Buster 1 of player $0 stuns buster 5 of player $1.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 6.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 stuns buster 1 of player $0.
+      Buster 6 of player $1 is busting ghost 6.
+      Buster 7 of player $1 is stunned
+  stdout: BUST 5
+      STUN 1 Stun 1
+      BUST 6
+      MOVE 1760 1600 Wander of
+frame 141 agent 0
+  stdout: MOVE 2710 383
+      MOVE 2710 383
+      MOVE 8337 6072
+      BUST 6
+frame 142 agent 1
+  summary: Buster 0 of player $0 moves to (6661,995)
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 6.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (11050,1590)
+      Buster 7 of player $1 is stunned
+  stdout: BUST 5
+      MOVE 1760 1760 Wander of
+      MOVE 2710 383
+      MOVE 1600 1600 Wander of
+frame 143 agent 0
+  stdout: MOVE 2710 383
+      MOVE 2710 383
+      MOVE 8337 6072
+      BUST 6
+frame 144 agent 1
+  summary: Buster 0 of player $0 moves to (5870,873)
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 trapped ghost 6.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (10258,1475)
+      Buster 7 of player $1 is stunned
+  stdout: BUST 5
+      MOVE 1600 1600 Wander of
+      MOVE 2710 383
+      MOVE 1600 1760 Wander of
+frame 145 agent 0
+  stdout: MOVE 9170 1629 I got your back!
+      MOVE 2710 383
+      MOVE 8337 6072
+      STUN 6
+frame 146 agent 1
+  summary: Buster 0 of player $0 moves to (6650,1052)
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 stuns buster 6 of player $1.
+      Buster 4 of player $1 is busting ghost 5.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 stuns buster 3 of player $0.
+      Buster 7 of player $1 is stunned
+  stdout: BUST 5
+      MOVE 1760 1600 Wander of
+      STUN 3 Stun 3
+      MOVE 1760 1760 Wander of
+frame 147 agent 0
+  stdout: MOVE 2710 383
+      MOVE 2710 383
+      MOVE 8337 6072
+      MOVE 9170 1629
+frame 148 agent 1
+  summary: Buster 0 of player $0 moves to (5861,918)
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 trapped ghost 5.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: BUST 5
+      MOVE 1760 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1760 1600 Wander of
+frame 149 agent 0
+  stdout: MOVE 2710 383
+      MOVE 2710 383
+      MOVE 8337 6072
+      MOVE 9170 1629
+frame 150 agent 1
+  summary: Buster 0 of player $0 moves to (5072,784)
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (8498,8004) while carrying ghost 5
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1760 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 151 agent 0
+  stdout: MOVE 2710 383
+      MOVE 2710 383
+      MOVE 8337 6072
+      MOVE 9170 1629
+frame 152 agent 1
+  summary: Buster 0 of player $0 moves to (4283,650)
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (9291,8109) while carrying ghost 5
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1760 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 153 agent 0
+  stdout: BUST 18 
+      MOVE 2710 383
+      MOVE 8337 6072
+      MOVE 9170 1629
+frame 154 agent 1
+  summary: Buster 0 of player $0 trapped ghost 18.
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (10084,8214) while carrying ghost 5
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1760 Wander of
+frame 155 agent 0
+  stdout: MOVE 0 0
+      MOVE 2710 383
+      MOVE 8337 6072
+      MOVE 9170 1629
+frame 156 agent 1
+  summary: Buster 0 of player $0 moves to (3492,530) while carrying ghost 18
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (10877,8319) while carrying ghost 5
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 157 agent 0
+  stdout: MOVE 0 0
+      MOVE 2710 383
+      MOVE 8337 6072
+      MOVE 9170 1629
+frame 158 agent 1
+  summary: Buster 0 of player $0 moves to (2701,410) while carrying ghost 18
+      Buster 1 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (11670,8425) while carrying ghost 5
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (9525,5973)
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1760 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1760 Wander of
+frame 159 agent 0
+  stdout: STUN 5
+      MOVE 2710 383
+      MOVE 9170 1629
+      MOVE 9170 1629
+frame 160 agent 1
+  summary: Buster 0 of player $0 stuns buster 5 of player $1.
+      Buster 2 of player $0 moves to (8484,5286)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (12463,8530) while carrying ghost 5
+      Buster 5 of player $1 moves to (2292,1198)
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (9460,5176)
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1600 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 9170 1629
+frame 161 agent 0
+  stdout: MOVE 0 0
+      MOVE 0 0
+      MOVE 2701 410
+      MOVE 9170 1629
+frame 162 agent 1
+  summary: Buster 0 of player $0 moves to (1910,290)
+      Buster 1 of player $0 moves to (1918,271)
+      Buster 2 of player $0 moves to (7872,4770)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (13256,8636) while carrying ghost 5
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (9395,4379)
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1760 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 9170 1629
+frame 163 agent 0
+  stdout: MOVE 0 0
+      MOVE 0 0
+      MOVE 2701 410
+      MOVE 9170 1629
+frame 164 agent 1
+  summary: Buster 0 of player $0 moves to (1119,170)
+      Buster 1 of player $0 moves to (1126,159)
+      Buster 2 of player $0 moves to (7260,4254)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (14049,8741) while carrying ghost 5
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (9330,3582)
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1600 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 9170 1629
+frame 165 agent 0
+  stdout: MOVE 3095 480
+      MOVE 3095 480
+      MOVE 3095 480
+      MOVE 9170 1629
+frame 166 agent 1
+  summary: Buster 0 of player $0 moves to (1909,294)
+      Buster 1 of player $0 moves to (1916,288)
+      Buster 2 of player $0 moves to (6667,3717)
+      Buster 4 of player $1 moves to (14414,8790) while carrying ghost 5
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (10258,1475)
+      Buster 7 of player $1 moves to (9265,2785)
+  stdout: MOVE 14414 8790 Take back 5
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 9170 1629
+frame 167 agent 0
+  stdout: BUST 18 
+      BUST 18 
+      MOVE 3393 213
+      MOVE 0 0
+frame 168 agent 1
+  summary: Buster 1 of player $0 trapped ghost 18.
+      Buster 2 of player $0 moves to (6121,3132)
+      Buster 3 of player $0 moves to (8382,1489)
+      Buster 4 of player $1 released ghost 5.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 trapped ghost 6.
+      Buster 7 of player $1 moves to (8532,2464)
+  stdout: RELEASE Release 5
+      MOVE 1600 1760 Wander of
+      BUST 6
+      MOVE 3393 213
+frame 169 agent 0
+  stdout: MOVE 10998 3034
+      MOVE 0 0
+      MOVE 10998 3034
+      MOVE 10998 3034
+frame 170 agent 1
+  summary: Buster 0 of player $0 moves to (2675,525)
+      Buster 1 of player $0 moves to (1125,169) while carrying ghost 18
+      Buster 2 of player $0 moves to (6921,3116)
+      Buster 3 of player $0 moves to (9071,1896)
+      Buster 4 of player $1 moves to (13620,8693)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (10743,2111) while carrying ghost 6
+      Buster 7 of player $1 moves to (9296,2702)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1760 Wander of
+      MOVE 15030 7729 Take back 6
+      MOVE 10803 3172 Approach 15
+frame 171 agent 0
+  stdout: MOVE 10998 3034
+      RELEASE
+      MOVE 10998 3034
+      MOVE 10743 2111 Hey stop!
+frame 172 agent 1
+  summary: Buster 0 of player $0 moves to (3441,756)
+      Buster 1 of player $0 released ghost 18.
+      Buster 2 of player $0 moves to (7721,3100)
+      Buster 3 of player $0 moves to (9864,1998)
+      Buster 4 of player $1 moves to (12826,8596)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (11228,2747) while carrying ghost 6
+      Buster 7 of player $1 moves to (10005,3072)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 15030 7729 Take back 6
+      MOVE 10925 3553 Approach 15
+frame 173 agent 0
+  stdout: MOVE 7440 9000
+      MOVE 7440 9000
+      MOVE 7440 9000
+      MOVE 11228 2747 Hey stop!
+frame 174 agent 1
+  summary: Buster 0 of player $0 moves to (3790,1476)
+      Buster 1 of player $0 moves to (1590,820)
+      Buster 2 of player $0 moves to (7683,3899)
+      Buster 3 of player $0 moves to (10565,2383)
+      Buster 4 of player $1 moves to (12032,8499)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (11713,3383) while carrying ghost 6
+      Buster 7 of player $1 is busting ghost 15.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 15030 7729 Take back 6
+      BUST 15 Bust 15
+frame 175 agent 0
+  stdout: MOVE 10975 3950
+      MOVE 10975 3950
+      MOVE 10975 3950
+      MOVE 11713 3383 Hey stop!
+frame 176 agent 1
+  summary: Buster 0 of player $0 moves to (4546,1736)
+      Buster 1 of player $0 moves to (2349,1073)
+      Buster 2 of player $0 moves to (8483,3911)
+      Buster 3 of player $0 moves to (11168,2908)
+      Buster 4 of player $1 moves to (11238,8402)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (12198,4019) while carrying ghost 6
+      Buster 7 of player $1 is busting ghost 15.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 15030 7729 Take back 6
+      BUST 15
+frame 177 agent 0
+  stdout: MOVE 10975 3950
+      MOVE 10975 3950
+      STUN 7
+      MOVE 12198 4019 Hey stop!
+frame 178 agent 1
+  summary: Buster 0 of player $0 moves to (5302,1996)
+      Buster 1 of player $0 moves to (3108,1326)
+      Buster 2 of player $0 stuns buster 7 of player $1.
+      Buster 3 of player $0 moves to (11712,3495)
+      Buster 4 of player $1 moves to (10444,8305)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (12683,4655) while carrying ghost 6
+      Buster 7 of player $1 stuns buster 2 of player $0.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1760 Wander of
+      MOVE 15030 7729 Take back 6
+      STUN 2 Stun 2
+frame 179 agent 0
+  stdout: MOVE 10975 3950
+      STUN 5
+      MOVE 8483 3911
+      MOVE 12683 4655 Hey stop!
+frame 180 agent 1
+  summary: Buster 0 of player $0 moves to (6058,2257)
+      Buster 1 of player $0 stuns buster 5 of player $1.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (12225,4108)
+      Buster 4 of player $1 moves to (9650,8208)
+      Buster 5 of player $1 moves to (2292,1198)
+      Buster 6 of player $1 moves to (13168,5291) while carrying ghost 6
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 15030 7729 Take back 6
+      MOVE 1760 1760 Wander of
+frame 181 agent 0
+  stdout: MOVE 10635 4160
+      MOVE 10635 4160
+      MOVE 8483 3911
+      MOVE 13168 5291 Hey stop!
+frame 182 agent 1
+  summary: Buster 0 of player $0 moves to (6797,2564)
+      Buster 1 of player $0 moves to (3857,1608)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (12724,4734)
+      Buster 4 of player $1 moves to (8856,8111)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (13654,5927) while carrying ghost 6
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 15030 7729 Take back 6
+      MOVE 1600 1600 Wander of
+frame 183 agent 0
+  stdout: MOVE 10835 4506
+      MOVE 10835 4506
+      MOVE 8483 3911
+      MOVE 13654 5927 Hey stop!
+frame 184 agent 1
+  summary: Buster 0 of player $0 moves to (7518,2911)
+      Buster 1 of player $0 moves to (4596,1915)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (13216,5365)
+      Buster 4 of player $1 moves to (8062,8014)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (14140,6563) while carrying ghost 6
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 15030 7729 Take back 6
+      MOVE 1760 1760 Wander of
+frame 185 agent 0
+  stdout: MOVE 7440 9000
+      MOVE 7440 9000
+      MOVE 8483 3911
+      STUN 6
+frame 186 agent 1
+  summary: Buster 0 of player $0 moves to (7508,3711)
+      Buster 1 of player $0 moves to (4894,2657)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 stuns buster 6 of player $1.
+      Buster 4 of player $1 moves to (7268,7916)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 stuns buster 3 of player $0.
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      STUN 3 Stun 3
+      MOVE 1600 1600 Wander of
+frame 187 agent 0
+  stdout: MOVE 11235 5198
+      MOVE 11235 5198
+      MOVE 8483 3911
+      MOVE 13216 5365
+frame 188 agent 1
+  summary: Buster 0 of player $0 moves to (8251,4007)
+      Buster 1 of player $0 moves to (5637,2955)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (8053,7761)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14140 6563
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 189 agent 0
+  stdout: MOVE 14140 6563
+      MOVE 7440 9000
+      MOVE 8483 3911
+      MOVE 13216 5365
+frame 190 agent 1
+  summary: Buster 0 of player $0 moves to (8985,4326)
+      Buster 1 of player $0 moves to (5866,3722)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (8838,7607)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14140 6563
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 191 agent 0
+  stdout: MOVE 10836 5164
+      MOVE 10836 5164
+      MOVE 8483 3911
+      MOVE 13216 5365
+frame 192 agent 1
+  summary: Buster 0 of player $0 moves to (9714,4656)
+      Buster 1 of player $0 moves to (6634,3945)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (9623,7452)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14140 6563
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1760 1600 Wander of
+frame 193 agent 0
+  stdout: BUST 15 
+      MOVE 11200 5329
+      MOVE 8483 3911
+      MOVE 13216 5365
+frame 194 agent 1
+  summary: Buster 0 of player $0 is busting ghost 15.
+      Buster 1 of player $0 moves to (7400,4177)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (10408,7298)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14140 6563
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1760 1600 Wander of
+frame 195 agent 0
+  stdout: BUST 15 
+      MOVE 11200 5329
+      MOVE 8483 3911
+      MOVE 13216 5365
+frame 196 agent 1
+  summary: Buster 0 of player $0 is busting ghost 15.
+      Buster 1 of player $0 moves to (8166,4409)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (11193,7143)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14140 6563
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 197 agent 0
+  stdout: BUST 15 
+      MOVE 11200 5329
+      MOVE 8483 3911
+      MOVE 13216 5365
+frame 198 agent 1
+  summary: Buster 0 of player $0 is busting ghost 15.
+      Buster 1 of player $0 moves to (8932,4641)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (11978,6989)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (10005,3072)
+  stdout: MOVE 14140 6563
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1760 1600 Wander of
+frame 199 agent 0
+  stdout: STUN 7
+      MOVE 11200 5329
+      MOVE 11200 5329
+      MOVE 13216 5365
+frame 200 agent 1
+  summary: Buster 0 of player $0 stuns buster 7 of player $1.
+      Buster 1 of player $0 moves to (9698,4873)
+      Buster 2 of player $0 moves to (9192,4281)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (12763,6834)
+      Buster 5 of player $1 moves to (2292,1198)
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (10379,3779)
+  stdout: MOVE 14140 6563
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 11200 5329 Approach 15
+frame 201 agent 0
+  stdout: BUST 15 
+      BUST 15 
+      MOVE 11200 5329
+      MOVE 13216 5365
+frame 202 agent 1
+  summary: Buster 0 of player $0 is busting ghost 15.
+      Buster 1 of player $0 is busting ghost 15.
+      Buster 2 of player $0 moves to (9901,4651)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 trapped ghost 6.
+      Buster 5 of player $1 moves to (1600,1600)
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: BUST 6
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1600 1760 Wander of
+frame 203 agent 0
+  stdout: BUST 15 
+      BUST 15 
+      BUST 15 
+      MOVE 13216 5365
+frame 204 agent 1
+  summary: Buster 0 of player $0 is busting ghost 15.
+      Buster 1 of player $0 is busting ghost 15.
+      Buster 2 of player $0 is busting ghost 15.
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (13428,7279) while carrying ghost 6
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14671 8111 Take back 6
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 205 agent 0
+  stdout: BUST 15 
+      BUST 15 
+      BUST 15 
+      MOVE 13216 5365
+frame 206 agent 1
+  summary: Buster 0 of player $0 is busting ghost 15.
+      Buster 1 of player $0 is busting ghost 15.
+      Buster 2 of player $0 is busting ghost 15.
+      Buster 4 of player $1 moves to (14093,7724) while carrying ghost 6
+      Buster 6 of player $1 moves to (14140,6563)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14671 8111 Take back 6
+      MOVE 1600 1600 Wander of
+      MOVE 14240 1760 Explore
+      MOVE 1760 1600 Wander of
+frame 207 agent 0
+  stdout: BUST 15 
+      BUST 15 
+      BUST 15 
+      MOVE 11200 5329
+frame 208 agent 1
+  summary: Buster 2 of player $0 trapped ghost 15.
+      Buster 3 of player $0 moves to (12416,5351)
+      Buster 4 of player $1 moves to (14671,8111) while carrying ghost 6
+      Buster 6 of player $1 moves to (13402,6253)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 14671 8111 Take back 6
+      MOVE 1600 1600 Wander of
+      MOVE 11200 5329 Approach 15
+      MOVE 1600 1760 Wander of
+frame 209 agent 0
+  stdout: MOVE 9901 4651 I got your back!
+      MOVE 7440 9000
+      MOVE 0 0
+      MOVE 7440 9000
+frame 210 agent 1
+  summary: Buster 0 of player $0 moves to (9901,4651)
+      Buster 1 of player $0 moves to (9314,5575)
+      Buster 2 of player $0 moves to (9177,4311) while carrying ghost 15
+      Buster 3 of player $0 moves to (11771,5824)
+      Buster 4 of player $1 released ghost 6.
+      Buster 5 of player $1 moves to (2369,1822)
+      Buster 6 of player $1 moves to (13802,5560)
+      Buster 7 of player $1 is stunned
+  stdout: RELEASE Release 6
+      MOVE 6281 2951 Intercept 2 in 6281 2951
+      MOVE 16000 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 211 agent 0
+  stdout: MOVE 9177 4311 I got your back!
+      MOVE 7440 9000
+      MOVE 0 0
+      MOVE 7440 9000
+frame 212 agent 1
+  summary: Buster 0 of player $0 moves to (9177,4311)
+      Buster 1 of player $0 moves to (8930,6277)
+      Buster 2 of player $0 moves to (8453,3971) while carrying ghost 15
+      Buster 3 of player $0 moves to (11126,6297)
+      Buster 4 of player $1 moves to (13873,8057)
+      Buster 5 of player $1 moves to (3138,2044)
+      Buster 6 of player $1 moves to (13894,4765)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 6281 2951 Intercept 2 in 6281 2951
+      MOVE 14240 1760 Explore
+      MOVE 1760 1600 Wander of
+frame 213 agent 0
+  stdout: MOVE 8453 3971 I got your back!
+      MOVE 7440 9000
+      MOVE 0 0
+      MOVE 7440 9000
+frame 214 agent 1
+  summary: Buster 0 of player $0 moves to (8453,3971)
+      Buster 1 of player $0 moves to (8546,6979)
+      Buster 2 of player $0 moves to (7729,3631) while carrying ghost 15
+      Buster 3 of player $0 moves to (10481,6770)
+      Buster 4 of player $1 moves to (13075,8003)
+      Buster 5 of player $1 moves to (3907,2266)
+      Buster 6 of player $1 moves to (13986,3970)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 6281 2951 Intercept 2 in 6281 2951
+      MOVE 14240 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 215 agent 0
+  stdout: MOVE 7729 3631 I got your back!
+      MOVE 7440 9000
+      MOVE 0 0
+      MOVE 7440 9000
+frame 216 agent 1
+  summary: Buster 0 of player $0 moves to (7729,3631)
+      Buster 1 of player $0 moves to (8162,7681)
+      Buster 2 of player $0 moves to (7005,3291) while carrying ghost 15
+      Buster 3 of player $0 moves to (9836,7243)
+      Buster 4 of player $1 moves to (12319,8265)
+      Buster 5 of player $1 moves to (4676,2488)
+      Buster 6 of player $1 moves to (14077,3175)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 10196 9000 Remember 0
+      MOVE 6281 2951 Intercept 2 in 6281 2951
+      MOVE 14240 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 217 agent 0
+  stdout: MOVE 7005 3291 I got your back!
+      MOVE 10007 9000
+      MOVE 0 0
+      MOVE 10007 9000
+frame 218 agent 1
+  summary: Buster 0 of player $0 moves to (7005,3291)
+      Buster 1 of player $0 moves to (8813,8146)
+      Buster 2 of player $0 moves to (6281,2951) while carrying ghost 15
+      Buster 3 of player $0 moves to (9913,8039)
+      Buster 4 of player $1 moves to (11563,8527)
+      Buster 5 of player $1 moves to (5432,2749)
+      Buster 6 of player $1 moves to (14169,2380)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 10196 9000 Remember 0
+      MOVE 7005 3291 Intercept 2 in 7005 3291
+      MOVE 14240 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 219 agent 0
+  stdout: MOVE 6281 2951 I got your back!
+      BUST 0 
+      STUN 5
+      BUST 0
+frame 220 agent 1
+  summary: Buster 0 of player $0 moves to (6281,2951)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 stuns buster 5 of player $1.
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 stuns buster 3 of player $0.
+      Buster 5 of player $1 stuns buster 2 of player $0.
+      Buster 6 of player $1 moves to (14240,1760)
+      Buster 7 of player $1 moves to (10379,3779)
+  stdout: STUN 3 Stun 3
+      STUN 2 Stun 2
+      MOVE 14240 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 221 agent 0
+  stdout: MOVE 0 0
+      MOVE 6281 2951
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 222 agent 1
+  summary: Buster 0 of player $0 moves to (5557,2611)
+      Buster 1 of player $0 moves to (8463,7427)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (13440,1760)
+      Buster 7 of player $1 moves to (9595,3621)
+  stdout: BUST 0 Bust 0
+      MOVE 1600 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 6281 2951
+frame 223 agent 0
+  stdout: MOVE 0 0
+      MOVE 6281 2951
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 224 agent 1
+  summary: Buster 0 of player $0 moves to (4833,2271)
+      Buster 1 of player $0 moves to (8112,6708)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (12640,1760)
+      Buster 7 of player $1 moves to (8811,3462)
+  stdout: BUST 0
+      MOVE 1600 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 6281 2951
+frame 225 agent 0
+  stdout: BUST 15 
+      MOVE 6281 2951
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 226 agent 1
+  summary: Buster 0 of player $0 trapped ghost 15.
+      Buster 1 of player $0 moves to (7762,5989)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (11840,1760)
+      Buster 7 of player $1 moves to (8027,3304)
+  stdout: BUST 0
+      MOVE 1760 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 6281 2951
+frame 227 agent 0
+  stdout: MOVE 0 0
+      MOVE 4833 2271 I got your back!
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 228 agent 1
+  summary: Buster 0 of player $0 moves to (4109,1931) while carrying ghost 15
+      Buster 1 of player $0 moves to (7267,5361)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (11040,1760)
+      Buster 7 of player $1 moves to (7254,3099)
+  stdout: BUST 0
+      MOVE 1760 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 229 agent 0
+  stdout: MOVE 0 0
+      MOVE 10046 9000
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 230 agent 1
+  summary: Buster 0 of player $0 moves to (3385,1591) while carrying ghost 15
+      Buster 1 of player $0 moves to (7753,5997)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (10240,1760)
+      Buster 7 of player $1 moves to (6481,2894)
+  stdout: BUST 0
+      MOVE 1760 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 231 agent 0
+  stdout: MOVE 0 0
+      MOVE 10046 9000
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 232 agent 1
+  summary: Buster 0 of player $0 moves to (2661,1251) while carrying ghost 15
+      Buster 1 of player $0 moves to (8239,6633)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (9440,1760)
+      Buster 7 of player $1 moves to (5708,2689)
+  stdout: BUST 0
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 233 agent 0
+  stdout: MOVE 0 0
+      MOVE 10046 9000
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 234 agent 1
+  summary: Buster 0 of player $0 moves to (1937,911) while carrying ghost 15
+      Buster 1 of player $0 moves to (8724,7269)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (8640,1760)
+      Buster 7 of player $1 moves to (4985,2346)
+  stdout: BUST 0
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 4109 1931 Move to 0 since can't stun or no sight (115)
+frame 235 agent 0
+  stdout: MOVE 0 0
+      MOVE 10046 9000
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 236 agent 1
+  summary: Buster 0 of player $0 moves to (1213,571) while carrying ghost 15
+      Buster 1 of player $0 moves to (9210,7905)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (7840,1760)
+      Buster 7 of player $1 wants to stun buster 0 but cannot.
+  stdout: BUST 0
+      MOVE 1600 1760 Wander of
+      MOVE 1760 1760 Explore
+      STUN 0 Intercept 0
+frame 237 agent 0
+  stdout: RELEASE
+      BUST 0 
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 238 agent 1
+  summary: Buster 0 of player $0 released ghost 15.
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (7040,1760)
+      Buster 7 of player $1 moves to (4204,2174)
+  stdout: BUST 0
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 239 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6281 2951
+      MOVE 9913 8039
+frame 240 agent 1
+  summary: Buster 0 of player $0 moves to (1792,1123)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 moves to (5432,2749)
+      Buster 6 of player $1 moves to (6240,1760)
+      Buster 7 of player $1 moves to (3414,2048)
+  stdout: BUST 0 Bust 0
+      MOVE 1760 1760 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1760 Wander of
+frame 241 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 10046 9000
+      STUN 4
+frame 242 agent 1
+  summary: Buster 0 of player $0 moves to (2371,1675)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 moves to (6704,3630)
+      Buster 3 of player $0 stuns buster 4 of player $1.
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 5 of player $1 moves to (4657,2549)
+      Buster 6 of player $1 stuns buster 2 of player $0.
+      Buster 7 of player $1 moves to (2637,1856)
+  stdout: BUST 0 Bust 0
+      MOVE 1600 1760 Wander of
+      STUN 2 Stun 2
+      MOVE 1600 1600 Wander of
+frame 243 agent 0
+  stdout: STUN 7
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 244 agent 1
+  summary: Buster 0 of player $0 stuns buster 7 of player $1.
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (3893,2312)
+      Buster 6 of player $1 moves to (5440,1760)
+      Buster 7 of player $1 moves to (1842,1769)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 245 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 246 agent 1
+  summary: Buster 0 of player $0 moves to (2950,2227)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (3129,2075)
+      Buster 6 of player $1 moves to (4640,1760)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 247 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 248 agent 1
+  summary: Buster 0 of player $0 moves to (3529,2779)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (2365,1838)
+      Buster 6 of player $1 moves to (3840,1760)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1600 Wander of
+frame 249 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 250 agent 1
+  summary: Buster 0 of player $0 moves to (4108,3331)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (1760,1600)
+      Buster 6 of player $1 moves to (3040,1760)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1760 1600 Wander of
+frame 251 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 252 agent 1
+  summary: Buster 0 of player $0 moves to (4687,3883)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (1600,1600)
+      Buster 6 of player $1 moves to (2240,1760)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1600 1760 Wander of
+frame 253 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 254 agent 1
+  summary: Buster 0 of player $0 moves to (5266,4435)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (1760,1600)
+      Buster 6 of player $1 moves to (1760,1760)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 1760 1760 Explore
+      MOVE 1760 1760 Wander of
+frame 255 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 256 agent 1
+  summary: Buster 0 of player $0 moves to (5845,4988)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (1760,1760)
+      Buster 6 of player $1 moves to (1760,2560)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1760 Wander of
+      MOVE 1760 7240 Explore
+      MOVE 1760 1760 Wander of
+frame 257 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 258 agent 1
+  summary: Buster 0 of player $0 moves to (6424,5541)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 6 of player $1 moves to (1760,3360)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1760 Wander of
+      MOVE 1760 7240 Explore
+      MOVE 1760 1600 Wander of
+frame 259 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 260 agent 1
+  summary: Buster 0 of player $0 moves to (7003,6094)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (1600,1600)
+      Buster 6 of player $1 moves to (1760,4160)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+frame 261 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 6704 3630
+      BUST 0
+frame 262 agent 1
+  summary: Buster 0 of player $0 moves to (7582,6647)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 moves to (11563,8527)
+      Buster 6 of player $1 moves to (1760,4960)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+frame 263 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 10046 9000
+      BUST 0
+frame 264 agent 1
+  summary: Buster 0 of player $0 moves to (8161,7200)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 moves to (7127,4309)
+      Buster 3 of player $0 is busting ghost 0.
+      Buster 4 of player $1 stuns buster 3 of player $0.
+      Buster 6 of player $1 moves to (1760,5760)
+      Buster 7 of player $1 moves to (1842,1769)
+  stdout: STUN 3 Stun 3
+      MOVE 1600 1600 Wander of
+      MOVE 1760 7240 Explore
+      MOVE 1760 1760 Wander of
+frame 265 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 
+      MOVE 10046 9000
+      MOVE 9913 8039
+frame 266 agent 1
+  summary: Buster 0 of player $0 moves to (8740,7752)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 moves to (7550,4988)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 6 of player $1 moves to (1760,6560)
+      Buster 7 of player $1 moves to (1600,1600)
+  stdout: BUST 0 Bust 0
+      MOVE 1600 1600 Wander of
+      MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+frame 267 agent 0
+  stdout: MOVE 10046 9000
+      BUST 0 Help me!!
+      MOVE 10046 9000
+      MOVE 9913 8039
+frame 268 agent 1
+  summary: Buster 0 of player $0 moves to (9318,8305)
+      Buster 1 of player $0 is busting ghost 0.
+      Buster 2 of player $0 moves to (7973,5667)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is busting ghost 0.
+      Buster 6 of player $1 moves to (2527,6786)
+  stdout: BUST 0 Bust 0
+      MOVE 1600 1600 Wander of
+      MOVE 10046 9000
+      MOVE 1600 1600 Wander of
+frame 269 agent 0
+  stdout: BUST 0 Help me!!
+      BUST 0 Help me!!
+      MOVE 10046 9000
+      MOVE 9913 8039
+frame 270 agent 1
+  summary: Buster 0 of player $0 trapped ghost 0.
+      Buster 2 of player $0 moves to (8396,6346)
+      Buster 3 of player $0 is stunned
+      Buster 6 of player $1 moves to (3294,7012)
+      Buster 7 of player $1 moves to (1600,1760)
+  stdout: BUST 0 Bust 0
+      MOVE 1600 1600 Wander of
+      MOVE 10046 9000
+      MOVE 1600 1760 Wander of
+frame 271 agent 0
+  stdout: MOVE 7118 6105
+      MOVE 9318 8305 I got your back!
+      MOVE 9318 8305 I got your back!
+      MOVE 9913 8039
+frame 272 agent 1
+  summary: Buster 0 of player $0 moves to (8752,7739) while carrying ghost 0
+      Buster 1 of player $0 moves to (9318,8305)
+      Buster 2 of player $0 moves to (8737,7070)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (10799,8765)
+      Buster 6 of player $1 moves to (4094,7029)
+      Buster 7 of player $1 moves to (1600,1600)
+  stdout: MOVE 10046 9000 Remember 0
+      MOVE 1600 1600 Wander of
+      MOVE 14240 7240 Explore
+      MOVE 1600 1600 Wander of
+frame 273 agent 0
+  stdout: MOVE 6552 5539
+      STUN 4
+      MOVE 8752 7739 I got your back!
+      MOVE 9913 8039
+frame 274 agent 1
+  summary: Buster 0 of player $0 moves to (8186,7173) while carrying ghost 0
+      Buster 1 of player $0 stuns buster 4 of player $1.
+      Buster 2 of player $0 moves to (8752,7739)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 moves to (10046,9000)
+      Buster 6 of player $1 moves to (4894,7046)
+      Buster 7 of player $1 moves to (1760,1600)
+  stdout: MOVE 10046 9000 Remember 0
+      MOVE 1600 1600 Wander of
+      MOVE 14240 7240 Explore
+      MOVE 1760 1600 Wander of
+frame 275 agent 0
+  stdout: MOVE 5986 4973
+      MOVE 8186 7173 I got your back!
+      MOVE 8186 7173 I got your back!
+      MOVE 9913 8039
+frame 276 agent 1
+  summary: Buster 0 of player $0 moves to (7620,6607) while carrying ghost 0
+      Buster 1 of player $0 moves to (8752,7739)
+      Buster 2 of player $0 moves to (8186,7173)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is stunned
+      Buster 6 of player $1 moves to (5694,7063)
+      Buster 7 of player $1 moves to (1600,1600)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 14240 7240 Explore
+      MOVE 1600 1600 Wander of
+frame 277 agent 0
+  stdout: MOVE 5420 4407
+      MOVE 7620 6607 I got your back!
+      MOVE 7620 6607 I got your back!
+      MOVE 9913 8039
+frame 278 agent 1
+  summary: Buster 0 of player $0 moves to (7054,6041) while carrying ghost 0
+      Buster 1 of player $0 moves to (8186,7173)
+      Buster 2 of player $0 moves to (7620,6607)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is stunned
+      Buster 6 of player $1 moves to (5739,6264)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 5807 5035 Intercept 0 in 5807 5035
+      MOVE 1600 1600 Wander of
+frame 279 agent 0
+  stdout: MOVE 4854 3841
+      MOVE 7054 6041 I got your back!
+      MOVE 7054 6041 I got your back!
+      MOVE 9913 8039
+frame 280 agent 1
+  summary: Buster 0 of player $0 moves to (6488,5475) while carrying ghost 0
+      Buster 1 of player $0 moves to (7620,6607)
+      Buster 2 of player $0 moves to (7054,6041)
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is stunned
+      Buster 6 of player $1 moves to (5802,5466)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 5839 5001 Intercept 0 in 5839 5001
+      MOVE 1600 1600 Wander of
+frame 281 agent 0
+  stdout: MOVE 4288 3275
+      MOVE 6488 5475 I got your back!
+      STUN 6
+      MOVE 9913 8039
+frame 282 agent 1
+  summary: Buster 0 of player $0 moves to (5922,4909) while carrying ghost 0
+      Buster 1 of player $0 moves to (7054,6041)
+      Buster 2 of player $0 stuns buster 6 of player $1.
+      Buster 3 of player $0 is stunned
+      Buster 4 of player $1 is stunned
+      Buster 6 of player $1 stuns buster 0 of player $0.
+      Buster 7 of player $1 moves to (2243,2077)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      STUN 0 Stun 0
+      MOVE 4043 3412 Intercept 0 in 4043 3412
+frame 283 agent 0
+  stdout: MOVE 5922 4909
+      BUST 0 
+      BUST 0 
+      MOVE 9913 8039
+frame 284 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 trapped ghost 0.
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (2235,2086)
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (1600,1600)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 5922 4909
+      MOVE 14240 9000 Explore
+      MOVE 1600 1600 Wander of
+frame 285 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 4854 3841
+      MOVE 7054 6041 I got your back!
+      MOVE 7054 6041 I got your back!
+frame 286 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 moves to (6488,5475) while carrying ghost 0
+      Buster 3 of player $0 moves to (9257,7581)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (2864,2580)
+      Buster 6 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 4624 3960 Intercept 1 in 4624 3960
+      MOVE 14240 9000 Explore
+      MOVE 1600 1600 Wander of
+frame 287 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 4288 3275
+      MOVE 6488 5475 I got your back!
+      MOVE 6488 5475 I got your back!
+frame 288 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 moves to (5922,4909) while carrying ghost 0
+      Buster 2 of player $0 moves to (6488,5475)
+      Buster 3 of player $0 moves to (8620,7097)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (3503,3061)
+      Buster 6 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 4654 3928 Intercept 1 in 4654 3928
+      MOVE 14240 9000 Explore
+      MOVE 1600 1600 Wander of
+frame 289 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 3722 2709
+      MOVE 5922 4909 I got your back!
+      MOVE 5922 4909 I got your back!
+frame 290 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 moves to (5356,4343) while carrying ghost 0
+      Buster 2 of player $0 moves to (5922,4909)
+      Buster 3 of player $0 moves to (7999,6593)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 moves to (4160,3518)
+      Buster 6 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 4691 3888 Intercept 1 in 4691 3888
+      MOVE 14240 9000 Explore
+      MOVE 1600 1600 Wander of
+frame 291 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 3156 2143
+      MOVE 5356 4343 I got your back!
+      MOVE 5356 4343 I got your back!
+frame 292 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 moves to (4790,3777) while carrying ghost 0
+      Buster 2 of player $0 moves to (5356,4343)
+      Buster 3 of player $0 moves to (7390,6074)
+      Buster 4 of player $1 is stunned
+      Buster 5 of player $1 stuns buster 1 of player $0.
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (2270,2037)
+  stdout: MOVE 1760 7240 Explore
+      STUN 1 Stun 1
+      MOVE 14240 9000 Explore
+      MOVE 3492 2832 Intercept 1 in 3492 2832
+frame 293 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 4790 3777
+      MOVE 0 0
+      MOVE 4790 3777
+frame 294 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 moves to (4735,3839)
+      Buster 3 of player $0 moves to (6790,5544)
+      Buster 4 of player $1 moves to (10046,9000)
+      Buster 5 of player $1 moves to (3696,3327)
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (2928,2492)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 3696 3327 Go away from 0
+      MOVE 14240 9000 Explore
+      MOVE 4790 3777
+frame 295 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 4790 3777
+      MOVE 0 0
+      MOVE 4790 3777
+frame 296 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 moves to (4114,3335)
+      Buster 3 of player $0 moves to (6190,5014)
+      Buster 4 of player $1 moves to (9263,8834)
+      Buster 5 of player $1 trapped ghost 0.
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (3586,2946)
+  stdout: MOVE 1760 7240 Explore
+      BUST 0 Bust 0
+      MOVE 14240 9000 Explore
+      MOVE 4790 3777
+frame 297 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 4790 3777
+      MOVE 3696 3327 Hey stop!
+      MOVE 3696 3327 Hey stop!
+frame 298 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 moves to (3696,3327)
+      Buster 3 of player $0 moves to (5527,4566)
+      Buster 4 of player $1 moves to (8480,8668)
+      Buster 5 of player $1 moves to (4422,3662) while carrying ghost 0
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 stuns buster 2 of player $0.
+  stdout: MOVE 1760 7240 Explore
+      MOVE 14548 8331 Take back 0
+      MOVE 14240 9000 Explore
+      STUN 2 Stun 2
+frame 299 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 4790 3777
+      MOVE 3696 3327
+      STUN 5
+frame 300 agent 1
+  summary: Buster 0 of player $0 is stunned
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 stuns buster 5 of player $1.
+      Buster 4 of player $1 moves to (7697,8502)
+      Buster 5 of player $1 moves to (5148,3997) while carrying ghost 0
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (2899,2536)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 14547 8331 Take back 0
+      MOVE 14240 9000 Explore
+      MOVE 1600 1760 Wander of
+frame 301 agent 0
+  stdout: MOVE 5922 4909
+      MOVE 4790 3777
+      MOVE 3696 3327
+      MOVE 0 0
+frame 302 agent 1
+  summary: Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4910,4056)
+      Buster 4 of player $1 moves to (7303,7806)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (5802,5466)
+      Buster 7 of player $1 moves to (3570,2972)
+  stdout: MOVE 5148 3997
+      MOVE 1600 1600 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 5148 3997 Approach 0
+frame 303 agent 0
+  stdout: STUN 6
+      MOVE 4790 3777
+      MOVE 3696 3327
+      MOVE 0 0
+frame 304 agent 1
+  summary: Buster 0 of player $0 stuns buster 6 of player $1.
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4293,3547)
+      Buster 4 of player $1 moves to (6507,7725)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 trapped ghost 0.
+      Buster 7 of player $1 moves to (4241,3408)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1760 Wander of
+      BUST 0 Bust 0
+      MOVE 5148 3997
+frame 305 agent 0
+  stdout: MOVE 0 0
+      MOVE 4790 3777
+      MOVE 3696 3327
+      MOVE 5802 5466
+frame 306 agent 1
+  summary: Buster 0 of player $0 moves to (5306,4398)
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4788,4176)
+      Buster 4 of player $1 moves to (6269,6961)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (4724,4045)
+  stdout: MOVE 5802 5466 Approach 0
+      MOVE 1600 1760 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 5802 5466
+frame 307 agent 0
+  stdout: BUST 0 
+      MOVE 4790 3777
+      MOVE 3696 3327
+      BUST 0
+frame 308 agent 1
+  summary: Buster 0 of player $0 trapped ghost 0.
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (5208,4682)
+  stdout: BUST 0 Bust 0
+      MOVE 1760 1760 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 5802 5466
+frame 309 agent 0
+  stdout: MOVE 3106 2198
+      MOVE 4790 3777
+      MOVE 3696 3327
+      MOVE 5306 4398 I got your back!
+frame 310 agent 1
+  summary: Buster 0 of player $0 moves to (4740,3832) while carrying ghost 0
+      Buster 1 of player $0 is stunned
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (5306,4398)
+      Buster 4 of player $1 moves to (5471,7010)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (4612,4149)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 1760 1600 Wander of
+frame 311 agent 0
+  stdout: MOVE 2540 1632
+      MOVE 4790 3777
+      MOVE 3696 3327
+      MOVE 4740 3832 I got your back!
+frame 312 agent 1
+  summary: Buster 0 of player $0 moves to (4174,3266) while carrying ghost 0
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4740,3832)
+      Buster 4 of player $1 moves to (4673,7059)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (3985,3652)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 1600 1760 Wander of
+frame 313 agent 0
+  stdout: MOVE 1974 1066
+      STUN 7
+      MOVE 3696 3327
+      MOVE 4174 3266 I got your back!
+frame 314 agent 1
+  summary: Buster 0 of player $0 moves to (3608,2700) while carrying ghost 0
+      Buster 1 of player $0 stuns buster 7 of player $1.
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (4174,3266)
+      Buster 4 of player $1 moves to (3875,7109)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 moves to (3379,3130)
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 1600 1600 Wander of
+frame 315 agent 0
+  stdout: MOVE 1408 500
+      MOVE 3608 2700 I got your back!
+      MOVE 3696 3327
+      MOVE 3608 2700 I got your back!
+frame 316 agent 1
+  summary: Buster 0 of player $0 moves to (3042,2134) while carrying ghost 0
+      Buster 1 of player $0 moves to (4199,3238)
+      Buster 2 of player $0 is stunned
+      Buster 3 of player $0 moves to (3608,2700)
+      Buster 4 of player $1 moves to (3077,7158)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1760 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 1760 1760 Wander of
+frame 317 agent 0
+  stdout: MOVE 842 0
+      MOVE 3042 2134 I got your back!
+      MOVE 3696 3327
+      MOVE 3042 2134 I got your back!
+frame 318 agent 1
+  summary: Buster 0 of player $0 moves to (2468,1577) while carrying ghost 0
+      Buster 1 of player $0 moves to (3620,2686)
+      Buster 3 of player $0 moves to (3042,2134)
+      Buster 4 of player $1 moves to (2279,7208)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1760 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 1600 1760 Wander of
+frame 319 agent 0
+  stdout: MOVE 0 0
+      MOVE 137 8462 Scan Map
+      MOVE 11203 -80 Scan Map
+      MOVE 14429 937 Scan Map
+frame 320 agent 1
+  summary: Buster 0 of player $0 moves to (1794,1146) while carrying ghost 0
+      Buster 1 of player $0 moves to (3207,3371)
+      Buster 2 of player $0 moves to (4424,2996)
+      Buster 3 of player $0 moves to (3838,2050)
+      Buster 4 of player $1 moves to (1760,7240)
+      Buster 5 of player $1 moves to (5148,3997)
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 7240 Explore
+      MOVE 1600 1600 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 1600 1600 Wander of
+frame 321 agent 0
+  stdout: MOVE 0 0
+      MOVE 137 8462 Scan Map
+      STUN 5
+      MOVE 11203 -80 Scan Map
+frame 322 agent 1
+  summary: Buster 0 of player $0 moves to (1120,715) while carrying ghost 0
+      Buster 1 of player $0 moves to (2794,4056)
+      Buster 2 of player $0 stuns buster 5 of player $1.
+      Buster 3 of player $0 moves to (4607,1828)
+      Buster 4 of player $1 moves to (1760,6440)
+      Buster 5 of player $1 moves to (4495,3535)
+      Buster 6 of player $1 is stunned
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 1760 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 1600 1600 Wander of
+frame 323 agent 0
+  stdout: RELEASE
+      MOVE 137 8462 Scan Map
+      MOVE 11203 -80 Scan Map
+      MOVE 14429 937 Scan Map
+frame 324 agent 1
+  summary: Buster 0 of player $0 released ghost 0.
+      Buster 1 of player $0 moves to (2381,4741)
+      Buster 2 of player $0 moves to (5153,2665)
+      Buster 3 of player $0 moves to (5404,1756)
+      Buster 4 of player $1 moves to (1760,5640)
+      Buster 5 of player $1 is stunned
+      Buster 6 of player $1 moves to (5802,5466)
+      Buster 7 of player $1 is stunned
+  stdout: MOVE 1760 1760 Explore
+      MOVE 1760 1600 Wander of
+      MOVE 14240 9000 Explore
+      MOVE 1760 1760 Wander of
+result
+  scores: 0=10 1=9
+  ranking (agent indexes, winner first): 0 1
