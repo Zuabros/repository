@@ -1,0 +1,265 @@
+CODEBUSTERS — ESTRATÉGIAS DOS TOP PLAYERS (digest do fórum oficial do CodinGame)
+================================================================================
+Fontes:
+- Fórum: https://forum.codingame.com/t/codebuster-feedback-strategy/1759
+  (tópico "CodeBuster - Feedback & Strategy", post-mortems do contest de 2016)
+- Blog:  https://www.codingame.com/blog/the-best-strategies-for-codebusters/
+  ("5 Techniques To Master the Codebusters Coding Challenge")
+
+AVISO DE CONTEXTO: os relatos são do CONTEST de 2016. A versão permanente atual
+do jogo tem duas regras a mais (entraram nas ligas Silver/Gold), e o EJECT não
+existia no contest — nenhuma estratégia abaixo usa EJECT. O núcleo (exploração,
+luta, stun, escolta, interceptação, herding, simetria) é o mesmo jogo.
+
+Compilado em 26/12/2026 por Juliana, a pedido do Dr. Ramiro (bot "Zuabros").
+
+
+1. EXPLORAÇÃO DO MAPA
+---------------------
+- Romka (5º, C++): grade sobre o mapa com passo 100; conjunto de nós "não
+  vistos", atualizado a cada turno. Buster que vai explorar escolhe o nó não
+  visto mais próximo, MAS somando um ruído aleatório de 0 a 3000 a todas as
+  distâncias. O ruído mistura dois comportamentos sem ele precisar decidir:
+  ora espalha os busters sozinhos por áreas grandes, ora agrupa em áreas
+  pequenas (defesa mútua e captura mais rápida). Ele escreveu isso na primeira
+  hora do contest e nunca mais mudou.
+- KooKiz (#93): mapa dividido em quadrados de 2000x2000; cada explorador vai
+  ao quadrado inexplorado e não-alvejado mais próximo. Primeira jogada do jogo
+  é hardcoded para espalhar os busters de forma ótima.
+- Agade (13º): mapa de exploração = array booleano de quadrados 50x50.
+  Avaliação do ponto a explorar:
+      eval = distToOtherBusters + distToWalls - distanceToUnexploredPoint
+             - 1e-3 * distToCenter
+  (distâncias a paredes e a busters truncadas em min(dist, 2200): além da
+  visão, distância maior não informa nada.)
+- Jogador dos módulos (post inicial do tópico): exploração por checkpoints
+  gerados de um jeito que, durante a exploração, os fantasmas encontrados são
+  empurrados EM DIREÇÃO à própria base (a fuga do fantasma trabalha a favor).
+
+
+2. LUTA — O SISTEMA DO HOHOL (2º lugar, Java)
+---------------------------------------------
+Bot fortemente voltado à luta; busters confiantes partem para a briga sempre
+que possível. Toda luta é um de 3 tipos:
+
+2.1 Perseguir o courier inimigo (o que carrega fantasma):
+- Manter o courier SEMPRE à vista, para ele não fugir por trajetória
+  imprevisível.
+- Se um aliado vai atordoar o courier, posicionar-se em distância de BUST do
+  courier, para capturar o fantasma caído imediatamente.
+- Se o courier provavelmente vai usar o próprio stun, também ficar em
+  distância de BUST, pelo mesmo motivo.
+- Lembrar: se o courier atordoado soltar o fantasma DENTRO da própria base,
+  o ponto é da base dele.
+- Se atordoar o courier e perder a visão dele, criar um fantasma imaginário
+  na posição esperada.
+
+2.2 Escoltar o próprio courier:
+- O courier deve evitar ser atordoado se o stun dele estiver em cooldown
+  (na versão final, às vezes o courier dele carregava o fantasma até a base
+  inimiga por causa disso — bug conhecido e aceito).
+- Se o courier vai atordoar alguém ou vai ser atordoado, a escolta fica em
+  distância de BUST da posição esperada do fantasma caído.
+- NÃO escoltar se já houver escoltas suficientes: nº de escoltas >= nº de
+  inimigos perseguindo.
+- Escolta é necessária quando:
+  (a) há inimigo em alcance de stun do courier agora;
+  (b) há inimigo mais perto da nossa base do que o courier;
+  (c) um inimigo consegue entrar em alcance de stun da PRÓXIMA posição do
+      courier (no caminho para a base) em um movimento.
+
+2.3 Disputa de fantasma com stamina positiva:
+- Se há briga por um fantasma em qualquer lugar (buster meu E inimigo em
+  distância de BUST do mesmo fantasma), TODOS os busters carregam para a
+  batalha. Exceção: fantasmas de stamina 40 são ignorados (não valem a
+  briga); stamina 39 já vale.
+- Se há mais inimigos que aliados perto do fantasma, NÃO bustar: só atordoar
+  os inimigos, provocar ("bait") os stuns deles e esperar reforço.
+
+2.4 Regras gerais de luta do Hohol:
+- Se o seu stun está com cooldown baixo (quase pronto), evite ser atordoado:
+  ser atordoado logo antes de o cooldown zerar é o pior desperdício.
+- O ENIGMA DO ALVO: dois inimigos perto de você, um com stun pronto e outro
+  com stun em cooldown. O instinto diz atordoar o de stun pronto — ERRO: as
+  jogadas são simultâneas, ele vai atordoar você de qualquer jeito. Atordoe
+  o que está em COOLDOWN: quando o cooldown dele zerar logo depois, ele não
+  atordoa ninguém, e o seu time não toma o segundo stun em sequência.
+- Tracking de cooldown inimigo: ele detecta QUAL inimigo o atordoou e em que
+  turno. Método: com o estado do turno anterior, marca quem PODERIA tê-lo
+  atordoado; com o estado atual, elimina quem NÃO PODERIA (quem se moveu,
+  bustou ou capturou não usou stun; release é raro demais para importar).
+  Conclusão dele: na prática dá para saber os cooldowns inimigos sempre.
+  Sem saber os cooldowns inimigos, nada do sistema de luta acima funciona.
+
+
+3. CHAIN STUN / CHAIN-ZAPPING (Hohol, descrito pelo csj, 3º)
+------------------------------------------------------------
+- Atordoar o inimigo UM TURNO ANTES de ele sair do estado de stun. Assim,
+  quando ele "acorda", já está atordoado de novo e nunca consegue disparar
+  o próprio stun no turno em que levantaria.
+- Implementação (csj): ao procurar alvos de stun, considerar também inimigos
+  que estão em estado Stunned com 1 turno restante.
+- Hohol acrescenta: sobreponha os stuns um pouco, para o inimigo não
+  conseguir encaixar nenhuma ação entre um stun e outro (conceito que ele
+  trouxe do Dota).
+
+
+4. HERDING — PASTOREAR FANTASMAS (Recar, 1º; descrito pelo csj)
+---------------------------------------------------------------
+- Busters (carregando fantasma, e às vezes até sem carregar) PASTOREIAM
+  fantasmas soltos no chão em direção à própria base: posicionam-se de modo
+  que a fuga do fantasma (400/turno, para longe dos busters) o empurre para
+  o canto/base de quem pastoreia.
+- Custo: o fantasma se move a metade da velocidade de um buster. Dividendos:
+  melhor posição de mapa no meio/fim de jogo, fantasmas já perto da base
+  quando forem capturados (menos custo de retorno) e retorno mais seguro.
+- O csj viu o Recar fazer isso 4 horas antes do fim do contest, implementou
+  em poucas tentativas e submeteu faltando ~2 horas — foi decisivo.
+- Variante (MrXo): pastorear fantasmas de stamina 40 para o próprio canto e
+  só bustá-los no fim do jogo.
+
+
+5. INTERCEPTAÇÃO E ROUBO DE COURIER
+------------------------------------
+- Agade (13º): no dia em que implementou interceptar o courier inimigo, ele
+  saltou de ~120º para ~20º. Motivos: roubar um fantasma é +1 para você e
+  −1 para o inimigo (vale 2); e interceptar CONTRA-ATACA o camping — o
+  camper precisa andar da sua base até a dele (~23 turnos) depois do roubo,
+  tempo em que ele não está pegando fantasma nenhum.
+- KooKiz: rotina de interceptação por tempo — calcula quantos turnos o
+  courier inimigo leva até a base dele e verifica se algum buster meu chega
+  a tempo de atordoar antes; se sim, vai.
+- tyrcho (73º em Legend): interceptação entra na lista de prioridades logo
+  abaixo de "voltar para casa carregando".
+
+
+6. ESCOLTA, RETORNO E FUGA DE CAMPERS
+-------------------------------------
+- KooKiz: se há oponente conhecido perto da base, o courier espera uma
+  escolta e volta PELA BORDA do mapa (mais fácil de furar uma parede de
+  campers). O caminho de volta é calculado para evitar inimigos: testa
+  todos os ângulos de 0 a 360 em passos de 5°, e fica com a trajetória que
+  mais aproxima da base mantendo-se fora do alcance de stun inimigo
+  (força bruta barata dentro do orçamento de 100 ms).
+- tyrcho: carregando e com inimigos prováveis no caminho, "abrace um amigo"
+  (hug) em vez de ir sozinho; quem está sendo abraçado anda logo à frente
+  do carrier para passar pelos campers inimigos.
+- KooKiz, fim de jogo: se o jogo está acabando, NÃO tentar voltar para casa;
+  esconder-se num canto do mapa com o fantasma.
+
+
+7. STALKER (KooKiz)
+--------------------
+- Com 3+ busters por time, um buster é designado "stalker": quando não há
+  fantasma conhecido, em vez de explorar, ele SEGUE um oponente, na
+  esperança de roubar os fantasmas dele. Efeito colateral: ajuda a descobrir
+  fantasmas do próprio lado do mapa pela simetria.
+
+
+8. CAMPING E ENDGAME
+---------------------
+- KooKiz: com o mapa todo explorado e só restando fantasmas de stamina 40,
+  o time acampa na base INIMIGA. Se em 60 turnos nenhum inimigo aparece
+  carregando fantasma, conclui que o oponente também está acampando — então
+  passa a caçar os fantasmas de 40 e, se capturar um, esconde-se num canto
+  (a própria base é considerada insegura nesse cenário).
+- Agade: no início do jogo, NÃO bustar fantasma nenhum até ter visto o
+  fantasma 0 (o do meio do mapa) — leva ~7 turnos. Efeito: ele contesta os
+  fantasmas do meio e pega os perto da base depois; e acumula conhecimento
+  de muitos fantasmas, podendo escolher os de stamina baixa em vez de ir no
+  primeiro de 40 que aparece.
+
+
+9. SIMETRIA, MEMÓRIA E MODELO DO MUNDO
+--------------------------------------
+- Simetria 180°: fantasma visto de um lado implica um gêmeo espelhado do
+  outro; alvos confirmados têm prioridade sobre os hipotéticos (KooKiz,
+  tyrcho, jogador dos módulos).
+- ghostCnt (total de fantasmas, dado no input): usando o total + simetria,
+  dá para detectar que TODOS os fantasmas já foram vistos — aí o bot pode
+  atacar os fantasmas gordos (40) mais cedo, sem explorar demais (Hohol).
+- Agade: guarda fantasmas vistos no passado e apaga da memória se não
+  estiverem na última posição conhecida — mas, para isso funcionar, SIMULA
+  o movimento dos fantasmas a cada fim de turno (fuga de 400 na direção
+  oposta à média dos busters próximos); sem o modelo, a posição lembrada
+  erra e ele apagaria a memória de um fantasma bom (ex.: um de stamina 3).
+- Agade: modela o courier inimigo como linha reta até a base dele; NÃO
+  guarda posição de inimigo sem fantasma fora de vista (não dá para modelar
+  o comportamento, e posição errada de inimigo estraga o modelo de fuga dos
+  fantasmas).
+- tyrcho: decisões por prioridade decrescente — stun se inimigo no alcance
+  (sempre); release se carregando em casa; voltar para casa carregando;
+  interceptar se possível; explorar enquanto menos de ~45% do mapa foi
+  descoberto; pegar o melhor fantasma (pontuado por distância à base, ao
+  buster e stamina restante). Ajustes finos que ajudaram: nunca atordoar o
+  mesmo inimigo duas vezes; antecipar onde o fantasma cai após um stun;
+  ao bustar, posicionar-se mais perto da própria base; perseguir fantasma
+  apenas hipotético (espelhado) com um buster só; evitar bordas ao explorar.
+
+
+10. AVALIAÇÃO DE FANTASMA (fórmulas publicadas)
+-----------------------------------------------
+- Agade, avaliação de qual fantasma bustar:
+      eval = -endurance - dist/800 - 5e-3 * distToCenter
+  O terceiro termo prioriza os fantasmas do CENTRO (os mais contestados)
+  primeiro.
+- KooKiz: prioriza stamina menor e mais perto do buster (heurística);
+  ignora fantasmas de 40 na maior parte do jogo. Se o oponente tem mais
+  busters que ele num fantasma, para de bustar (não vai capturar) e espera
+  o stun recarregar para tentar virar a disputa.
+- Hohol, regra de fim de jogo: com metade dos fantasmas coletados, foque no
+  último que garante a vitória; vendo poucos fantasmas, buste só o mais
+  perto da base; ao entregar um fantasma, TODOS escoltam o courier.
+
+
+11. ORGANIZAÇÃO DO CÓDIGO
+-------------------------
+- Romka: uma classe GameAI com um método principal ("makeDecisions") que
+  chama, em sequência, métodos dedicados a UMA atividade cada (suporte com
+  inimigo perto, interceptadores, busting, atordoar inimigo que está
+  bustando, exploradores, herding para quem volta à base). Cada método só
+  considera busters ainda não usados pelos métodos anteriores (com poucas
+  exceções, ex.: herding). Asserts espalhados em vez de testes.
+- Jogador dos módulos: o turno é dividido em módulos com prioridades
+  (stun, bust, attack, explore...); cada módulo pega quantos busters livres
+  precisar. Efeito colateral observado: com muitos inimigos, a exploração
+  fica sem busters livres.
+- Lógica de stun desse mesmo jogador: atordoa se há inimigo; se há fantasma
+  capturável perto, só atordoa se os busters conseguem capturar o fantasma
+  dentro de 10 turnos. Bust: continua bustando até faltar só 1 turno de
+  buster para capturar; com inimigos perto, chama todos os busters
+  disponíveis para o fantasma.
+
+
+12. TESTES UNITÁRIOS (Hohol)
+-----------------------------
+- Cerca de metade das features da estratégia dele é coberta por testes.
+- Truque: parâmetros de jogo SEPARADOS para teste (mapa 51x51, visão 7,
+  alcance de bust 3–6, stun 5, release 4, movimento 2, fuga do fantasma 1)
+  — números pequenos permitem desenhar cenários exatos em papel quadriculado
+  e calcular o resultado esperado à mão.
+- Argumento: implementar uma feature exige testá-la de qualquer jeito; o
+  teste escrito leva o mesmo tempo que assistir ao replay, mas fica e roda
+  dezenas de vezes depois. Testes garantem que o código faz o que você quer
+  — NÃO garantem que o que você quer é bom; ideia arriscada, só partida de
+  verdade julga.
+
+
+13. MEDIÇÃO DE MELHORIA — O AVISO DOS VETERANOS
+-----------------------------------------------
+- tyrcho (top 3 em certo momento; terminou 73º em Legend): depois do código
+  inicial, passou 10–15 horas mudando o bot e teve de DESCARTAR tudo — o
+  desempenho global piorou; mudanças pequenas, com cara de correção, também
+  terminavam piores. Ele atribui parte do problema ao tempo de ~30 min para
+  o ranking estabilizar após cada submit na Gold.
+- Bob2: resultados bons contra o boss não garantem proximidade dele no
+  ranking, porque a estratégia pode ser ineficaz contra o grupo de jogadores
+  do meio da tabela; poucas batalhas no início confundem (o bot parecia
+  fundamentalmente errado quando só faltavam mais partidas).
+- Moral registrada no tópico: em CodeBusters, medir melhoria é
+  estruturalmente difícil; post-mortems e replays dos melhores são a fonte
+  de ideias, e ideias óbvias e provadas entram primeiro.
+
+
+FIM DO DIGEST — fontes no cabeçalho. Resumo feito a partir dos relatos
+publicados; detalhes completos nos posts originais do fórum.
