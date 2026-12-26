@@ -1,0 +1,29 @@
+game 953797991
+options: seed=130397573
+    ghosts=15
+    busters=3
+agents:
+  0 Zuabros (me, agent_id 7052068)
+  1 DTA (agent_id 784172)
+frame 0
+  summary: Who you gonna call... ?
+frame 1 agent 0
+  stderr: Virgin 35 added.
+  stdout: MOVE 3377 2098
+      BUST 5 
+      MOVE 3377 2098
+frame 2 agent 1
+  referee: ¤RED¤Timeout: the program did not provide 3 input lines in due time... $1 will no longer be active in this game.§RED§
+  summary: Buster 0 of player $0 moves to (2370,1816)
+      Buster 1 of player $0 is busting ghost 5.
+      Buster 2 of player $0 moves to (1544,2343)
+frame 3 agent 0
+  summary: Buster 0 of player $0 trapped ghost 5.
+      Buster 2 of player $0 moves to (2337,2237)
+  stdout: BUST 5 
+      BUST 5 
+      MOVE 3377 2098
+result
+  scores: 0=1 1=0
+  ranking (agent indexes, winner first): 0 1
+  tooltips: frame 2: $1: timeout!

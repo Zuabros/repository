@@ -1,0 +1,36 @@
+game 953797989
+options: seed=351016690
+    ghosts=17
+    busters=3
+agents:
+  0 BlitzProg (agent_id 607098)
+  1 Zuabros (me, agent_id 7052068)
+frame 0
+  summary: Who you gonna call... ?
+frame 1 agent 0
+  referee: ¤RED¤Timeout: the program did not provide 3 input lines in due time... $0 will no longer be active in this game.§RED§
+frame 2 agent 1
+  summary: Buster 3 of player $1 moves to (13997,6709)
+      Buster 4 of player $1 moves to (12754,8177)
+      Buster 5 of player $1 moves to (15181,5754)
+  stdout: MOVE 12892 4812 Face Zuabros!
+      MOVE 10946 8015 Face Zuabros!
+      MOVE 14751 717 Face Zuabros!
+frame 3 agent 1
+  summary: Buster 3 of player $1 moves to (13198,6745)
+      Buster 4 of player $1 is busting ghost 4.
+      Buster 5 of player $1 moves to (14417,5991)
+  stderr: Virgin 34 added.
+  stdout: MOVE 11778 6810
+      BUST 4 
+      MOVE 11778 6810
+frame 4 agent 1
+  summary: Buster 3 of player $1 trapped ghost 4.
+      Buster 5 of player $1 moves to (13653,6228)
+  stdout: BUST 4 
+      BUST 4 
+      MOVE 11778 6810
+result
+  scores: 0=0 1=1
+  ranking (agent indexes, winner first): 1 0
+  tooltips: frame 2: $0: timeout!
