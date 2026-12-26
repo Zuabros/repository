@@ -7,7 +7,9 @@ Regras da casa: alterações de código são do Gemini (servo ou web); Juliana e
 1. **USE_ANTIHERD (v2.7) — CONSTRUÍDA, falta testar**
    Trava de alocação: no máximo 2 busters por fantasma NÃO visto (virgins/memória); fantasmas visíveis sem teto; se a trava esvaziar a lista, vale o comportamento atual.
    Evidência: manada confirmada frame a frame em 3 das 6 derrotas 2+ (Lanken f12–f20, Saelyos f11, Fabien.D f4/f8/f18–f20).
-   Estado: servo entregou `bot-v27-antiherd.cs`; diff contra a v2.6 conferido = só 3 inserções (header, const, bloco de filtro usando `alocados` e `gl`, que já existiam). Falta: bateria contra o Bosspectre (baseline v2.6) e, se sustentar, arena.
+   Estado (26/12 18:52): o Gemini web entregou blocos próprios (anti-herd + retrap juntos, caps diferentes: memória/stamina<=3 = 1 buster; visível stamina>3 = 2), que substituem a versão do servo via API. Juliana montou e conferiu o diff (única adaptação: guarda `stunnable == null` no retrap). Baterias de 6 vs Bosspectre, baseline v2.6 fresca = 1V–5D, 45×55 (−10): **Teste A (só anti-herd) = 0V–6D, 41×54 (−13) — não sustentou, ataque caiu. Teste B (anti-herd + retrap) = 4V–2D, 53×53 (0) — melhor das três.** Leitura: o retrap parece ser o motor; falta bateria maior (12–18) do B e o isolamento "só retrap" antes de qualquer arena.
+   **Isolamento só-retrap (v2.7c, 15 jogos, 26/12 19:03): 2V–13D, 123×140 (−17; −1,13/jogo)** — taxa melhor que a da baseline fresca (−1,67/jogo), mas 8 das 13 derrotas por exatamente 1 fantasma.
+   **Teste B em 15 jogos (26/12 19:08): 1V–1E–13D, 108×133 (−25; −1,67/jogo)** — PIOR que o só-retrap em n igual. **Interação não existe: o anti-manada subtrai, não soma. Pela regra do próprio Gemini, ANTI_HERD descartado de vez; fica o só-retrap (v2.7c) como candidata.** Baseline em n=15 segue devendo para a comparação final do retrap.
 
 2. **Re-trap prioritário do fantasma derrubado + proteção do carregador**
    Evidência mais forte da dissecção: 5 fantasmas roubados em 4 jogos após stun no carregador; a nossa re-captura é sistematicamente mais lenta que a deles (eles têm buster livre colado no ponto da queda). Sem os roubos: 3 empates e 1 vitória nas 6 derrotas.
@@ -24,6 +26,9 @@ Regras da casa: alterações de código são do Gemini (servo ou web); Juliana e
 
 6. **EJECT como empurrão/pastoreio (padrão Fabien.D) — hipótese nova**
    Fabien.D usou 15 ejects em coordenadas quase idênticas (2233,6388 → 2219,6377 → 2208,6370): empurrar fantasma aos poucos, NÃO o relay em cadeia que faliu nos nossos testes. GamesterB usou 6, Jleguen 4. Reabre o arquivo do eject com mecanismo novo; desenhar e testar isolado, uma hipótese por vez.
+
+## EXPERIMENTO PRONTO (ordem do Dr., 26/12 18:50)
+- **USE_RADAR**: flag nova no painel (gate no disparo do RADAR; desligada, o buster cai no scan normal). Arquivos prontos e no GitHub: `bot-v26-noradar.cs` (v2.6 pura + flag OFF — teste limpo contra a campeã) e `bot-v27-noradar.cs` (v2.7 B + flag OFF). Nas versões normais a flag fica `true`.
 
 ## ANÁLISES PENDENTES
 
